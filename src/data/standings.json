@@ -1,58 +1,58 @@
 {
-  "lastUpdated": "2026-11-25T02:35:16.229Z",
+  "lastUpdated": "2026-11-30T02:48:26.000Z",
   "AFC": [
     {
       "seed": "1",
       "team": "Buffalo",
-      "record": "9-1-0",
+      "record": "10-1-0",
       "status": ""
     },
     {
       "seed": "2",
-      "team": "Denver",
-      "record": "8-2-0",
+      "team": "Jacksonville",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "3",
-      "team": "Jacksonville",
-      "record": "7-3-0",
+      "team": "Cincinnati",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "4",
-      "team": "Cincinnati",
-      "record": "7-3-0",
+      "team": "Denver",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "5",
       "team": "Kansas City",
-      "record": "8-2-0",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "6",
-      "team": "Cleveland",
-      "record": "6-4-0",
+      "team": "Pittsburgh",
+      "record": "7-4-0",
       "status": ""
     },
     {
       "seed": "7",
-      "team": "Pittsburgh",
+      "team": "Cleveland",
       "record": "6-4-0",
       "status": ""
     },
     {
       "seed": "8",
       "team": "New England",
-      "record": "5-5-0",
+      "record": "6-5-0",
       "status": ""
     },
     {
       "seed": "9",
       "team": "Houston",
-      "record": "4-6-0",
+      "record": "5-6-0",
       "status": ""
     },
     {
@@ -63,38 +63,38 @@
     },
     {
       "seed": "11",
-      "team": "Baltimore",
-      "record": "4-7-0",
+      "team": "N.Y. Jets",
+      "record": "4-8-0",
       "status": ""
     },
     {
       "seed": "12",
-      "team": "N.Y. Jets",
-      "record": "3-8-0",
+      "team": "Baltimore",
+      "record": "4-8-0",
       "status": ""
     },
     {
       "seed": "13",
       "team": "Indianapolis",
-      "record": "3-8-0",
+      "record": "3-9-0",
       "status": ""
     },
     {
       "seed": "14",
-      "team": "L.A. Chargers",
-      "record": "1-9-0",
+      "team": "Miami",
+      "record": "1-10-0",
       "status": ""
     },
     {
       "seed": "15",
-      "team": "Miami",
-      "record": "1-9-0",
+      "team": "L.A. Chargers",
+      "record": "1-10-0",
       "status": ""
     },
     {
       "seed": "16",
       "team": "Tennessee",
-      "record": "1-9-0",
+      "record": "1-10-0",
       "status": ""
     }
   ],
@@ -102,19 +102,19 @@
     {
       "seed": "1",
       "team": "San Francisco",
-      "record": "9-1-0",
+      "record": "10-1-0",
       "status": ""
     },
     {
       "seed": "2",
-      "team": "Detroit",
-      "record": "8-2-0",
+      "team": "Chicago",
+      "record": "9-2-0",
       "status": ""
     },
     {
       "seed": "3",
       "team": "N.Y. Giants",
-      "record": "6-3-1",
+      "record": "7-3-1",
       "status": ""
     },
     {
@@ -125,74 +125,74 @@
     },
     {
       "seed": "5",
-      "team": "Chicago",
-      "record": "8-2-0",
+      "team": "Detroit",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "6",
       "team": "Minnesota",
-      "record": "7-3-0",
+      "record": "8-3-0",
       "status": ""
     },
     {
       "seed": "7",
-      "team": "Green Bay",
-      "record": "6-4-0",
+      "team": "L.A. Rams",
+      "record": "7-4-0",
       "status": ""
     },
     {
       "seed": "8",
-      "team": "Seattle",
-      "record": "6-4-0",
+      "team": "Green Bay",
+      "record": "6-5-0",
       "status": ""
     },
     {
       "seed": "9",
-      "team": "L.A. Rams",
-      "record": "6-4-0",
+      "team": "Seattle",
+      "record": "6-5-0",
       "status": ""
     },
     {
       "seed": "10",
-      "team": "Dallas",
-      "record": "5-6-0",
+      "team": "Washington",
+      "record": "5-5-1",
       "status": ""
     },
     {
       "seed": "11",
-      "team": "Washington",
-      "record": "4-5-1",
+      "team": "Dallas",
+      "record": "5-7-0",
       "status": ""
     },
     {
       "seed": "12",
+      "team": "Philadelphia",
+      "record": "4-7-0",
+      "status": ""
+    },
+    {
+      "seed": "13",
       "team": "Tampa Bay",
       "record": "3-7-0",
       "status": ""
     },
     {
-      "seed": "13",
-      "team": "Atlanta",
-      "record": "3-7-0",
-      "status": ""
-    },
-    {
       "seed": "14",
-      "team": "New Orleans",
-      "record": "3-7-0",
+      "team": "Atlanta",
+      "record": "3-8-0",
       "status": ""
     },
     {
       "seed": "15",
-      "team": "Philadelphia",
-      "record": "3-7-0",
+      "team": "New Orleans",
+      "record": "3-8-0",
       "status": ""
     },
     {
       "seed": "16",
       "team": "Arizona",
-      "record": "3-8-0",
+      "record": "3-9-0",
       "status": ""
     }
   ]
