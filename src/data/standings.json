@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:10:51.211Z",
+  "lastUpdated": "2026-12-04T14:06:45.577Z",
   "AFC": [
     {
       "seed": "1",
@@ -9,25 +9,25 @@
     },
     {
       "seed": "2",
+      "team": "Kansas City",
+      "record": "9-3-0",
+      "status": ""
+    },
+    {
+      "seed": "3",
       "team": "Jacksonville",
       "record": "8-3-0",
       "status": ""
     },
     {
-      "seed": "3",
+      "seed": "4",
       "team": "Cincinnati",
       "record": "8-3-0",
       "status": ""
     },
     {
-      "seed": "4",
-      "team": "Denver",
-      "record": "8-3-0",
-      "status": ""
-    },
-    {
       "seed": "5",
-      "team": "Kansas City",
+      "team": "Denver",
       "record": "8-3-0",
       "status": ""
     },
@@ -138,7 +138,7 @@
     {
       "seed": "7",
       "team": "L.A. Rams",
-      "record": "7-4-0",
+      "record": "7-5-0",
       "status": ""
     },
     {
