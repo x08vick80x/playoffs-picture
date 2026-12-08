@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:58:13.882Z",
+  "lastUpdated": "2026-12-08T17:33:45.807Z",
   "AFC": [
     {
       "seed": "1",
@@ -137,20 +137,20 @@
     },
     {
       "seed": "7",
-      "team": "L.A. Rams",
-      "record": "7-5-0",
-      "status": ""
-    },
-    {
-      "seed": "8",
       "team": "Green Bay",
       "record": "7-5-0",
       "status": ""
     },
     {
-      "seed": "9",
+      "seed": "8",
       "team": "Seattle",
-      "record": "6-5-0",
+      "record": "7-5-0",
+      "status": ""
+    },
+    {
+      "seed": "9",
+      "team": "L.A. Rams",
+      "record": "7-5-0",
       "status": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "seed": "11",
       "team": "Dallas",
-      "record": "5-7-0",
+      "record": "5-8-0",
       "status": ""
     },
     {
