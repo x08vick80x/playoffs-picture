@@ -1,632 +1,13 @@
 {
   "bubble": {
-    "AFC": [
-      {
-        "name": "Browns",
-        "conf": "AFC",
-        "top": 2391.328125,
-        "record": "7-5",
-        "probability": "52%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Bengals",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Falcons",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Giants",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "7-4-1"
-          },
-          {
-            "opponent": "Ravens",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Colts",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Bengals",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "8-4-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Bengals",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Texans",
-        "conf": "AFC",
-        "top": 2541.328125,
-        "record": "5-7",
-        "probability": "8%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Steelers",
-            "location": "@",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Commanders",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "5-6-1"
-          },
-          {
-            "opponent": "Jaguars",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Eagles",
-            "location": "@",
-            "week": "REG16",
-            "date": "Thursday, December 24",
-            "time": "8:15 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Packers",
-            "location": "@",
-            "week": "REG17",
-            "date": "Monday, January 4",
-            "time": "8:15 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Titans",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "2-10-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Steelers",
-          "location": "@",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Raiders",
-        "conf": "AFC",
-        "top": 2691.328125,
-        "record": "5-7",
-        "probability": "5%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Chargers",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "4:05 PM",
-            "opponentRecord": "1-11-0"
-          },
-          {
-            "opponent": "Broncos",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "4:25 PM",
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Titans",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "4:05 PM",
-            "opponentRecord": "2-10-0"
-          },
-          {
-            "opponent": "Cardinals",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "4:05 PM",
-            "opponentRecord": "4-9-0"
-          },
-          {
-            "opponent": "Chiefs",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-3-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Chargers",
-          "location": "vs",
-          "date": "Sunday, December 13",
-          "time": "4:05 PM"
-        }
-      },
-      {
-        "name": "Ravens",
-        "conf": "AFC",
-        "top": 2991.328125,
-        "record": "4-8",
-        "probability": "1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Buccaneers",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Steelers",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Browns",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Bengals",
-            "location": "@",
-            "week": "REG17",
-            "date": "Thursday, December 31",
-            "time": "8:15 PM",
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Steelers",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "8-4-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Buccaneers",
-          "location": "vs",
-          "date": "Sunday, December 13",
-          "time": "1:00 PM"
-        }
-      },
-      {
-        "name": "Jets",
-        "conf": "AFC",
-        "top": 2841.328125,
-        "record": "4-8",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Broncos",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Cardinals",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "4:05 PM",
-            "opponentRecord": "4-9-0"
-          },
-          {
-            "opponent": "Patriots",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Vikings",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Bills",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "10-2-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Broncos",
-          "location": "vs",
-          "date": "Sunday, December 13",
-          "time": "1:00 PM"
-        }
-      },
-      {
-        "name": "Colts",
-        "conf": "AFC",
-        "top": 3141.328125,
-        "record": "3-9",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Eagles",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Titans",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "2-10-0"
-          },
-          {
-            "opponent": "Bengals",
-            "location": "vs",
-            "week": "REG16",
-            "date": null,
-            "time": null,
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Browns",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Jaguars",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "8-4-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Eagles",
-          "location": "@",
-          "date": "Sunday, December 13",
-          "time": "1:00 PM"
-        }
-      }
-    ],
+    "AFC": [],
     "NFC": [
-      {
-        "name": "Seahawks",
-        "conf": "NFC",
-        "top": 2391.828125,
-        "record": "7-5",
-        "probability": "48%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Cowboys",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Monday, December 7",
-            "time": null,
-            "opponentRecord": "5-8-0"
-          },
-          {
-            "opponent": "Giants",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "4:25 PM",
-            "opponentRecord": "7-4-1"
-          },
-          {
-            "opponent": "Eagles",
-            "location": "@",
-            "week": "REG15",
-            "date": "Saturday, December 19",
-            "time": "5:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Rams",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": "8:15 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Panthers",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "6-6-0"
-          },
-          {
-            "opponent": "Rams",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-5-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Cowboys",
-          "location": "vs",
-          "date": "Monday, December 7",
-          "time": null
-        }
-      },
-      {
-        "name": "Rams",
-        "conf": "NFC",
-        "top": 2542.828125,
-        "record": "7-5",
-        "probability": "33%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Chiefs",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Thursday, December 3",
-            "time": null,
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "49ers",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "4:25 PM",
-            "opponentRecord": "11-1-0"
-          },
-          {
-            "opponent": "Cowboys",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "4:25 PM",
-            "opponentRecord": "5-8-0"
-          },
-          {
-            "opponent": "Seahawks",
-            "location": "@",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": "8:15 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Buccaneers",
-            "location": "@",
-            "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Seahawks",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-5-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Chiefs",
-          "location": "vs",
-          "date": "Thursday, December 3",
-          "time": null
-        }
-      },
-      {
-        "name": "Commanders",
-        "conf": "NFC",
-        "top": 2693.328125,
-        "record": "5-6-1",
-        "probability": "15%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Titans",
-            "location": "@",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "2-10-0"
-          },
-          {
-            "opponent": "Texans",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "5-7-0"
-          },
-          {
-            "opponent": "Falcons",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Vikings",
-            "location": "@",
-            "week": "REG16",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Jaguars",
-            "location": "@",
-            "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Cowboys",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "5-8-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Titans",
-          "location": "@",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Buccaneers",
-        "conf": "NFC",
-        "top": 2993.828125,
-        "record": "4-8",
-        "probability": "11%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Chargers",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "1-11-0"
-          },
-          {
-            "opponent": "Ravens",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Saints",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Falcons",
-            "location": "@",
-            "week": "REG16",
-            "date": null,
-            "time": null,
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Rams",
-            "location": "vs",
-            "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Saints",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "3-9-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Chargers",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
       {
         "name": "Cowboys",
         "conf": "NFC",
-        "top": 2843.328125,
-        "record": "5-8",
-        "probability": "5%",
+        "top": 1506.296875,
+        "record": "36-10",
+        "probability": "",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -677,459 +58,11 @@
           "date": "Monday, December 7",
           "time": null
         }
-      },
-      {
-        "name": "Falcons",
-        "conf": "NFC",
-        "top": 3446.828125,
-        "record": "3-9",
-        "probability": "2%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Lions",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Browns",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Commanders",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "5-6-1"
-          },
-          {
-            "opponent": "Buccaneers",
-            "location": "vs",
-            "week": "REG16",
-            "date": null,
-            "time": null,
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Saints",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Panthers",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "6-6-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Lions",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Eagles",
-        "conf": "NFC",
-        "top": 3144.828125,
-        "record": "4-8",
-        "probability": "1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Cardinals",
-            "location": "@",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "4-9-0"
-          },
-          {
-            "opponent": "Colts",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Seahawks",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Saturday, December 19",
-            "time": "5:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Texans",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Thursday, December 24",
-            "time": "8:15 PM",
-            "opponentRecord": "5-7-0"
-          },
-          {
-            "opponent": "49ers",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "8:20 PM",
-            "opponentRecord": "11-1-0"
-          },
-          {
-            "opponent": "Giants",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-4-1"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Cardinals",
-          "location": "@",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Saints",
-        "conf": "NFC",
-        "top": 3597.828125,
-        "record": "3-9",
-        "probability": "1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Packers",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Panthers",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "6-6-0"
-          },
-          {
-            "opponent": "Buccaneers",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Cardinals",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "4-9-0"
-          },
-          {
-            "opponent": "Falcons",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Buccaneers",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "4-8-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Packers",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Cardinals",
-        "conf": "NFC",
-        "top": 3295.828125,
-        "record": "4-9",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Eagles",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Jets",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "4:05 PM",
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Saints",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Raiders",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "4:05 PM",
-            "opponentRecord": "5-7-0"
-          },
-          {
-            "opponent": "49ers",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "11-1-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Eagles",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
       }
     ]
   },
   "eliminated": {
-    "AFC": [
-      {
-        "name": "Titans",
-        "conf": "AFC",
-        "top": 3834.328125,
-        "record": "2-10",
-        "probability": "",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Commanders",
-            "location": "vs",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "5-6-1"
-          },
-          {
-            "opponent": "Lions",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Colts",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "3-9-0"
-          },
-          {
-            "opponent": "Raiders",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "4:05 PM",
-            "opponentRecord": "5-7-0"
-          },
-          {
-            "opponent": "Steelers",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "8-4-0"
-          },
-          {
-            "opponent": "Texans",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "5-7-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Commanders",
-          "location": "vs",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Chargers",
-        "conf": "AFC",
-        "top": 3986.328125,
-        "record": "1-11",
-        "probability": "",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Buccaneers",
-            "location": "@",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "4-8-0"
-          },
-          {
-            "opponent": "Raiders",
-            "location": "@",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "4:05 PM",
-            "opponentRecord": "5-7-0"
-          },
-          {
-            "opponent": "49ers",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Thursday, December 17",
-            "time": "8:15 PM",
-            "opponentRecord": "11-1-0"
-          },
-          {
-            "opponent": "Dolphins",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "1-11-0"
-          },
-          {
-            "opponent": "Chiefs",
-            "location": "vs",
-            "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Broncos",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-3-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Buccaneers",
-          "location": "@",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      },
-      {
-        "name": "Dolphins",
-        "conf": "AFC",
-        "top": 4138.328125,
-        "record": "1-11",
-        "probability": "",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Broncos",
-            "location": "@",
-            "week": "REG13",
-            "date": "Sunday, December 6",
-            "time": null,
-            "opponentRecord": "9-3-0"
-          },
-          {
-            "opponent": "Bears",
-            "location": "vs",
-            "week": "REG14",
-            "date": "Sunday, December 13",
-            "time": "1:00 PM",
-            "opponentRecord": "10-2-0"
-          },
-          {
-            "opponent": "Packers",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": "1:00 PM",
-            "opponentRecord": "7-5-0"
-          },
-          {
-            "opponent": "Chargers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "1-11-0"
-          },
-          {
-            "opponent": "Bills",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "10-2-0"
-          },
-          {
-            "opponent": "Patriots",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-5-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Broncos",
-          "location": "@",
-          "date": "Sunday, December 6",
-          "time": null
-        }
-      }
-    ],
+    "AFC": [],
     "NFC": []
   },
   "seeds": {
@@ -1137,7 +70,7 @@
       {
         "name": "Bills",
         "record": "10-2",
-        "probability": ">99%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1200,7 +133,7 @@
       {
         "name": "Broncos",
         "record": "9-3",
-        "probability": "98%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1263,7 +196,7 @@
       {
         "name": "Jaguars",
         "record": "8-4",
-        "probability": "98%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1326,7 +259,7 @@
       {
         "name": "Steelers",
         "record": "8-4",
-        "probability": "85%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1389,7 +322,7 @@
       {
         "name": "Chiefs",
         "record": "9-3",
-        "probability": "99%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1452,7 +385,7 @@
       {
         "name": "Bengals",
         "record": "8-4",
-        "probability": "87%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1515,7 +448,7 @@
       {
         "name": "Patriots",
         "record": "7-5",
-        "probability": "67%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1580,7 +513,7 @@
       {
         "name": "49ers",
         "record": "11-1",
-        "probability": ">99%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1643,7 +576,7 @@
       {
         "name": "Bears",
         "record": "10-2",
-        "probability": "99%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1705,8 +638,8 @@
       },
       {
         "name": "Giants",
-        "record": "7-4-1",
-        "probability": "80%",
+        "record": "7-4",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1769,7 +702,7 @@
       {
         "name": "Panthers",
         "record": "6-6",
-        "probability": "85%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1832,7 +765,7 @@
       {
         "name": "Lions",
         "record": "9-3",
-        "probability": "91%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1895,7 +828,7 @@
       {
         "name": "Vikings",
         "record": "9-3",
-        "probability": "97%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1958,7 +891,7 @@
       {
         "name": "Packers",
         "record": "7-5",
-        "probability": "31%",
+        "probability": "100%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -2175,19 +1108,19 @@
       "rank": 26,
       "team": "Commanders",
       "trend": "-7",
-      "blurb": "The Commanders blew a fantastic opportunity to make up some ground on the division-leading Giants on Sunday, appearing flat and falling to the Titans in an upset that sure felt as if it washed away all the good vibes Washington had accumulated over the last month. The disappointed (if not disgusted) post-game comments made in Washington’s locker room spoke for the entire team, which also was forced to endure another Jayden Daniels exit due to injury. How this team responds might determine Dan Quinn’s future."
+      "blurb": "The Commanders blew a fantastic opportunity to make up some ground on the division-leading Giants on Sunday, appearing flat and falling to the Titans in an upset that sure felt as if it washed away all the good vibes Washington had accumulated over the last month. The disappointed (if not disgusted) postgame comments made in Washington’s locker room spoke for the entire team, which also was forced to endure another Jayden Daniels exit due to injury. How this group responds might determine Dan Quinn’s future."
     },
     {
       "rank": 27,
       "team": "Cardinals",
       "trend": "+4",
-      "blurb": "Kedon Slovis injected life into Arizona’s offense, which turned two largely unknown receivers (Harrison Wallace III and Reggie Virgil) into stars in Sunday's victory. Slovis was pretty great too, firing a few beautiful passes -- including two balls up the seam for touchdowns -- and propelling a late Cardinals comeback with a cool demeanor typically seen in experienced quarterbacks, not a player making his first NFL start. Even if it wasn’t consequential to the larger league picture, the Cardinals needed a performance like this in an otherwise dreary season."
+      "blurb": "Kedon Slovis injected life into Arizona’s offense, turning two largely unknown receivers (Harrison Wallace III and Reggie Virgil) into stars in Sunday's victory. Slovis was pretty great, firing a few beautiful passes -- including two balls up the seam for touchdowns -- and propelling a late Cardinals comeback with a cool demeanor typically seen in experienced quarterbacks, not a player making his first NFL start. Even if it wasn’t consequential to the larger league picture, the Cardinals needed a performance like this in an otherwise-dreary season."
     },
     {
       "rank": 28,
       "team": "Eagles",
       "trend": "-5",
-      "blurb": "The Eagles had no business losing this game. Bad teams find ways to snatch defeat from the jaws of victory, though, and that’s exactly what Philadelphia did on Sunday. Joe Milton III’s fourth-quarter meltdown erased a showing that included a few highlight throws and should have led to a victory, adding a finishing touch on the team-wide collapse that included allowing a 91-yard touchdown thrown to a receiver running a hitch route. That’s just bad football, folks."
+      "blurb": "The Eagles had no business losing this game at Arizona. Bad teams find ways to snatch defeat from the jaws of victory, though, and that’s exactly what Philadelphia did on Sunday. Joe Milton III’s fourth-quarter meltdown erased a showing that included a few highlight throws and should have led to a victory, adding a finishing touch on the team-wide collapse that included allowing a 91-yard touchdown to a receiver running a hitch route. That’s just bad football, folks."
     },
     {
       "rank": 29,
@@ -2199,13 +1132,13 @@
       "rank": 30,
       "team": "Ravens",
       "trend": "-3",
-      "blurb": "The bye week arrived far too late for the Ravens, who will have five more opportunities to end their losing streak before season’s end. If they can’t do that, everyone in that building should be worried about their jobs."
+      "blurb": "The bye week arrived far too late for the Ravens, who will have five more opportunities to end their losing streak (a league-worst seven games at the moment) before season’s end. If they can’t do that, everyone in that building should be worried about their jobs."
     },
     {
       "rank": 31,
       "team": "Chargers",
       "trend": "+1",
-      "blurb": "The Chargers fired offensive coordinator Mike McDaniel on Monday in a move that came a month late. Justin Herbert threw two of the worst interceptions of his season in Sunday's loss to the Bucs, and Los Angeles dropped another game in a campaign that would likely result in mass firings for any other franchise. We’ll see if they descend far enough to prompt a similar reaction."
+      "blurb": "The Chargers fired offensive coordinator Mike McDaniel on Monday in a move that came a month late. Justin Herbert threw two of the worst interceptions of his season in Sunday's loss to the Bucs, and Los Angeles dropped another game in a campaign that would likely result in mass firings for any other franchise. We’ll see if the Bolts descend far enough to prompt that kind of housecleaning."
     },
     {
       "rank": 32,
