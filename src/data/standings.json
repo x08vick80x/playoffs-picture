@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T01:51:34.510Z",
+  "lastUpdated": "2026-12-11T22:30:54.280Z",
   "AFC": [
     {
       "seed": "1",
@@ -39,14 +39,14 @@
     },
     {
       "seed": "7",
-      "team": "New England",
+      "team": "Cleveland",
       "record": "7-5-0",
       "status": ""
     },
     {
       "seed": "8",
-      "team": "Cleveland",
-      "record": "7-5-0",
+      "team": "New England",
+      "record": "7-6-0",
       "status": ""
     },
     {
@@ -125,13 +125,13 @@
     },
     {
       "seed": "5",
-      "team": "Detroit",
-      "record": "9-3-0",
+      "team": "Minnesota",
+      "record": "10-3-0",
       "status": ""
     },
     {
       "seed": "6",
-      "team": "Minnesota",
+      "team": "Detroit",
       "record": "9-3-0",
       "status": ""
     },
