@@ -156,6 +156,8 @@ async function scrape() {
                 teams: [] as (PlayoffTeam & { conf: Conference; top: number })[],
                 eliminatedTop: 100000 // default large
             };
+            // Clinched teams sit under their own header, with no PLAYOFF PROBABILITY block.
+            const clinchedRanges: [number, number][] = [];
 
             const allDivs = Array.from(document.body.querySelectorAll<HTMLElement>('*'));
             const getTop = (el: Element | null) => {
@@ -177,6 +179,19 @@ async function scrape() {
                     result.eliminatedTop = top; // Take the highest specific header
                 }
             });
+
+            // Each "CLINCHED A PLAYOFF SPOT" section runs until the next section header.
+            const sectionTops = allDivs
+                .filter(el => ['H2', 'H3'].includes(el.tagName) && el.innerText)
+                .map(el => ({ top: getTop(el), text: el.innerText.trim().toUpperCase() }))
+                .filter(h => h.top > 100)
+                .sort((a, b) => a.top - b.top);
+            sectionTops.forEach((h, i) => {
+                if (!h.text.startsWith('CLINCHED')) return;
+                const next = sectionTops.slice(i + 1).find(o => o.text !== h.text);
+                clinchedRanges.push([h.top, next ? next.top : result.eliminatedTop]);
+            });
+            const isClinched = (top: number) => clinchedRanges.some(([start, end]) => top > start && top < end);
 
             // Find All Teams
             const mapKeys = Object.keys(teamsConf);
@@ -210,10 +225,12 @@ async function scrape() {
 
                     let probability = "";
                     const percentMatch = fullText.match(/(\d+%|>\d+%|<\d+%)/);
-                    if (percentMatch) {
+                    if (isClinched(elTop)) {
+                        probability = "Clinched";
+                    } else if (percentMatch) {
                         probability = percentMatch[0];
                     } else if (fullText.toLowerCase().includes('clinched') || fullText.toLowerCase().includes('division')) {
-                        probability = "100%";
+                        probability = "Clinched";
                     }
 
                     const recordMatch = fullText.match(/(\d+-\d+(?:-\d+)?)/);
@@ -294,6 +311,7 @@ async function scrape() {
         // 2b. Sorting Helper
         const parseProbability = (probStr?: string) => {
             if (!probStr) return -1;
+            if (probStr === 'Clinched') return 101;
             if (probStr.includes('<1')) return 0.5; // Treat <1% as 0.5%
             if (probStr.includes('>99')) return 99.5;
             const num = parseInt(probStr.replace(/\D/g, ''), 10);

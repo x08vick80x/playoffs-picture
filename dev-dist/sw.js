@@ -101,7 +101,7 @@ define(['./workbox-42eaa964'], (function (workbox) { 'use strict';
   }), 'GET');
   workbox.registerRoute(({
     request
-  }) => request.mode === 'navigate', new workbox.NetworkFirst({
+  }) => request.mode === "navigate", new workbox.NetworkFirst({
     "cacheName": "pages-v1",
     "networkTimeoutSeconds": 5,
     "fetchOptions": {
