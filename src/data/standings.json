@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T23:59:13.621Z",
+  "lastUpdated": "2026-12-16T08:42:10.067Z",
   "AFC": [
     {
       "seed": "1",
@@ -15,14 +15,14 @@
     },
     {
       "seed": "3",
-      "team": "Cincinnati",
+      "team": "Jacksonville",
       "record": "9-4-0",
       "status": ""
     },
     {
       "seed": "4",
-      "team": "Jacksonville",
-      "record": "8-4-0",
+      "team": "Cincinnati",
+      "record": "9-4-0",
       "status": ""
     },
     {
@@ -33,13 +33,13 @@
     },
     {
       "seed": "6",
-      "team": "Pittsburgh",
-      "record": "8-4-0",
+      "team": "Cleveland",
+      "record": "8-5-0",
       "status": ""
     },
     {
       "seed": "7",
-      "team": "Cleveland",
+      "team": "Pittsburgh",
       "record": "8-5-0",
       "status": ""
     },
