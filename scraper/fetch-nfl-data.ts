@@ -11,6 +11,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const TARGET_URL = 'https://www.nfl.com/standings/playoff-picture';
+const WEEK_MATCHES_TIMEOUT = 15000;
 
 const TEAMS_CONF: Record<string, Conference> = {
     // AFC
@@ -384,7 +385,7 @@ async function scrape() {
             // Simple wait for hydration
             await new Promise(r => setTimeout(r, 1500));
 
-            const weekMatches = await page.evaluate((currentWeek, currentSlug) => {
+            const readMatches = () => page.evaluate((currentWeek, currentSlug) => {
                 const matches: (ScheduleMatch & { week: string })[] = [];
                 const seenConfig = new Map<string, number>(); // "teamA-at-teamB" -> index in matches
 
@@ -442,6 +443,15 @@ async function scrape() {
                 });
                 return matches;
             }, week, gameSlug);
+
+            // nfl.com server-renders the games, then hydration briefly empties the list before
+            // rebuilding it. Reading during that gap yields 0 games, so read again until it is back.
+            let weekMatches = await readMatches();
+            const deadline = Date.now() + WEEK_MATCHES_TIMEOUT;
+            while (weekMatches.length === 0 && Date.now() < deadline) {
+                await new Promise(r => setTimeout(r, 250));
+                weekMatches = await readMatches();
+            }
             console.log(`Found ${weekMatches.length} matchups in ${week}.`);
             allMatches.push(...weekMatches);
         }
