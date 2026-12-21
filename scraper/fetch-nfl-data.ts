@@ -567,7 +567,8 @@ async function scrape() {
         const rankings = await page.evaluate(() => {
             const text = document.body.innerText || '';
             const results = [];
-            const regex = /Rank\n(\d+)\n(?:Rank (increased|decreased) by\n(\d+)|—\nNo Rank change)\n([^\n]+)\n(\d+-\d+(?:-\d+)?)\n\n([\s\S]*?)(?=\nRank\n\d+\n|$)/g;
+            // nfl.com may show an arrow glyph (↖/↙) on its own line before "Rank increased/decreased by"; keep it optional.
+            const regex = /Rank\n(\d+)\n(?:[^\n]{1,3}\n)?(?:Rank (increased|decreased) by\n(\d+)|—\nNo Rank change)\n([^\n]+)\n(\d+-\d+(?:-\d+)?)\n\n([\s\S]*?)(?=\nRank\n\d+\n|$)/g;
 
             let match;
             while ((match = regex.exec(text)) !== null) {
