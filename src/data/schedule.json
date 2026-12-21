@@ -1948,6 +1948,15 @@
       "week": "REG15",
       "matches": [
         {
+          "home": "Chiefs",
+          "away": "Patriots",
+          "date": "Monday, December 21",
+          "time": "8:15 PM",
+          "final": false,
+          "awayScore": null,
+          "homeScore": null
+        },
+        {
           "home": "Chargers",
           "away": "49ers",
           "date": "Thursday, December 17",
@@ -2081,15 +2090,6 @@
           "final": true,
           "awayScore": 27,
           "homeScore": 24
-        },
-        {
-          "home": "Chiefs",
-          "away": "Patriots",
-          "date": "Monday, December 21",
-          "time": "8:15 PM",
-          "final": false,
-          "awayScore": null,
-          "homeScore": null
         }
       ]
     },
@@ -2542,6 +2542,74 @@
     }
   ],
   "teamSchedules": {
+    "Patriots": [
+      {
+        "opponent": "Chiefs",
+        "location": "@",
+        "week": "REG15",
+        "date": "Monday, December 21",
+        "time": "8:15 PM",
+        "opponentRecord": "9-4-0"
+      },
+      {
+        "opponent": "Jets",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "1:00 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Broncos",
+        "location": "vs",
+        "week": "REG17",
+        "date": null,
+        "time": null,
+        "opponentRecord": "11-3-0"
+      },
+      {
+        "opponent": "Dolphins",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "1-13-0"
+      }
+    ],
+    "Chiefs": [
+      {
+        "opponent": "Patriots",
+        "location": "vs",
+        "week": "REG15",
+        "date": "Monday, December 21",
+        "time": "8:15 PM",
+        "opponentRecord": "7-6-0"
+      },
+      {
+        "opponent": "49ers",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "4:25 PM",
+        "opponentRecord": "13-1-0"
+      },
+      {
+        "opponent": "Chargers",
+        "location": "@",
+        "week": "REG17",
+        "date": null,
+        "time": null,
+        "opponentRecord": "2-12-0"
+      },
+      {
+        "opponent": "Raiders",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "5-9-0"
+      }
+    ],
     "49ers": [
       {
         "opponent": "Chargers",
@@ -3560,74 +3628,6 @@
         "date": null,
         "time": null,
         "opponentRecord": "11-3-0"
-      }
-    ],
-    "Patriots": [
-      {
-        "opponent": "Chiefs",
-        "location": "@",
-        "week": "REG15",
-        "date": "Monday, December 21",
-        "time": "8:15 PM",
-        "opponentRecord": "9-4-0"
-      },
-      {
-        "opponent": "Jets",
-        "location": "@",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Broncos",
-        "location": "vs",
-        "week": "REG17",
-        "date": null,
-        "time": null,
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Dolphins",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "1-13-0"
-      }
-    ],
-    "Chiefs": [
-      {
-        "opponent": "Patriots",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Monday, December 21",
-        "time": "8:15 PM",
-        "opponentRecord": "7-6-0"
-      },
-      {
-        "opponent": "49ers",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "4:25 PM",
-        "opponentRecord": "13-1-0"
-      },
-      {
-        "opponent": "Chargers",
-        "location": "@",
-        "week": "REG17",
-        "date": null,
-        "time": null,
-        "opponentRecord": "2-12-0"
-      },
-      {
-        "opponent": "Raiders",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "5-9-0"
       }
     ]
   }
