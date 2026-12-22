@@ -2,196 +2,49 @@
   "bubble": {
     "AFC": [
       {
-        "name": "Patriots",
+        "name": "Browns",
         "conf": "AFC",
-        "top": 2322.25,
-        "record": "7-6",
-        "probability": "47%",
+        "top": 2358.25,
+        "record": "8-6",
+        "probability": "45%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
           {
-            "opponent": "Chiefs",
+            "opponent": "Giants",
             "location": "@",
             "week": "REG15",
-            "date": "Monday, December 21",
-            "time": "8:15 PM",
-            "opponentRecord": "9-4-0"
+            "date": "Sunday, December 20",
+            "time": null,
+            "opponentRecord": "8-5-1"
           },
           {
-            "opponent": "Jets",
+            "opponent": "Ravens",
             "location": "@",
             "week": "REG16",
             "date": "Sunday, December 27",
             "time": "1:00 PM",
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "4-9-1"
           },
           {
-            "opponent": "Broncos",
-            "location": "vs",
-            "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "11-3-0"
-          },
-          {
-            "opponent": "Dolphins",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "1-13-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Chiefs",
-          "location": "@",
-          "date": "Monday, December 21",
-          "time": "8:15 PM"
-        }
-      },
-      {
-        "name": "Texans",
-        "conf": "AFC",
-        "top": 2476.25,
-        "record": "5-9",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Jaguars",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": null,
-            "opponentRecord": "10-4-0"
-          },
-          {
-            "opponent": "Eagles",
-            "location": "@",
-            "week": "REG16",
-            "date": "Thursday, December 24",
-            "time": "8:15 PM",
-            "opponentRecord": "4-10-0"
-          },
-          {
-            "opponent": "Packers",
-            "location": "@",
-            "week": "REG17",
-            "date": "Monday, January 4",
-            "time": "8:15 PM",
-            "opponentRecord": "8-6-0"
-          },
-          {
-            "opponent": "Titans",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "3-11-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Jaguars",
-          "location": "vs",
-          "date": "Sunday, December 20",
-          "time": null
-        }
-      },
-      {
-        "name": "Raiders",
-        "conf": "AFC",
-        "top": 2630.25,
-        "record": "5-9",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Broncos",
-            "location": "vs",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": null,
-            "opponentRecord": "11-3-0"
-          },
-          {
-            "opponent": "Titans",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "4:05 PM",
-            "opponentRecord": "3-11-0"
-          },
-          {
-            "opponent": "Cardinals",
-            "location": "@",
-            "week": "REG17",
-            "date": "Sunday, January 3",
-            "time": "4:05 PM",
-            "opponentRecord": "4-10-0"
-          },
-          {
-            "opponent": "Chiefs",
-            "location": "@",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-4-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Broncos",
-          "location": "vs",
-          "date": "Sunday, December 20",
-          "time": null
-        }
-      },
-      {
-        "name": "Jets",
-        "conf": "AFC",
-        "top": 2784.25,
-        "record": "5-9",
-        "probability": "<1%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Cardinals",
-            "location": "@",
-            "week": "REG15",
-            "date": "Sunday, December 20",
-            "time": null,
-            "opponentRecord": "4-10-0"
-          },
-          {
-            "opponent": "Patriots",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": "1:00 PM",
-            "opponentRecord": "7-6-0"
-          },
-          {
-            "opponent": "Vikings",
+            "opponent": "Colts",
             "location": "vs",
             "week": "REG17",
             "date": "Sunday, January 3",
             "time": "1:00 PM",
-            "opponentRecord": "10-4-0"
+            "opponentRecord": "4-10-0"
           },
           {
-            "opponent": "Bills",
+            "opponent": "Bengals",
             "location": "@",
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "12-2-0"
+            "opponentRecord": "9-5-0"
           }
         ],
         "nextOpponent": {
-          "opponent": "Cardinals",
+          "opponent": "Giants",
           "location": "@",
           "date": "Sunday, December 20",
           "time": null
@@ -202,7 +55,7 @@
       {
         "name": "Rams",
         "conf": "NFC",
-        "top": 2322.25,
+        "top": 2358.25,
         "record": "8-6",
         "probability": "20%",
         "trend": "0",
@@ -228,8 +81,8 @@
             "opponent": "Buccaneers",
             "location": "@",
             "week": "REG17",
-            "date": null,
-            "time": null,
+            "date": "Sunday, January 3",
+            "time": "1:00 PM",
             "opponentRecord": "5-9-0"
           },
           {
@@ -251,9 +104,9 @@
       {
         "name": "Packers",
         "conf": "NFC",
-        "top": 2476.25,
+        "top": 2512.25,
         "record": "8-6",
-        "probability": "16%",
+        "probability": "17%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -300,7 +153,7 @@
       {
         "name": "Commanders",
         "conf": "NFC",
-        "top": 2630.25,
+        "top": 2666.25,
         "record": "6-7-1",
         "probability": "7%",
         "trend": "0",
@@ -326,8 +179,8 @@
             "opponent": "Jaguars",
             "location": "@",
             "week": "REG17",
-            "date": null,
-            "time": null,
+            "date": "Saturday, January 2",
+            "time": "4:30 PM",
             "opponentRecord": "10-4-0"
           },
           {
@@ -351,9 +204,156 @@
   "eliminated": {
     "AFC": [
       {
+        "name": "Texans",
+        "conf": "AFC",
+        "top": 2903.25,
+        "record": "5-9",
+        "probability": "",
+        "trend": "0",
+        "trendDirection": "same",
+        "remainingSchedule": [
+          {
+            "opponent": "Jaguars",
+            "location": "vs",
+            "week": "REG15",
+            "date": "Sunday, December 20",
+            "time": null,
+            "opponentRecord": "10-4-0"
+          },
+          {
+            "opponent": "Eagles",
+            "location": "@",
+            "week": "REG16",
+            "date": "Thursday, December 24",
+            "time": "8:15 PM",
+            "opponentRecord": "4-10-0"
+          },
+          {
+            "opponent": "Packers",
+            "location": "@",
+            "week": "REG17",
+            "date": "Monday, January 4",
+            "time": "8:15 PM",
+            "opponentRecord": "8-6-0"
+          },
+          {
+            "opponent": "Titans",
+            "location": "vs",
+            "week": "REG18",
+            "date": null,
+            "time": null,
+            "opponentRecord": "3-11-0"
+          }
+        ],
+        "nextOpponent": {
+          "opponent": "Jaguars",
+          "location": "vs",
+          "date": "Sunday, December 20",
+          "time": null
+        }
+      },
+      {
+        "name": "Raiders",
+        "conf": "AFC",
+        "top": 3059.25,
+        "record": "5-9",
+        "probability": "",
+        "trend": "0",
+        "trendDirection": "same",
+        "remainingSchedule": [
+          {
+            "opponent": "Broncos",
+            "location": "vs",
+            "week": "REG15",
+            "date": "Sunday, December 20",
+            "time": null,
+            "opponentRecord": "11-3-0"
+          },
+          {
+            "opponent": "Titans",
+            "location": "vs",
+            "week": "REG16",
+            "date": "Sunday, December 27",
+            "time": "4:05 PM",
+            "opponentRecord": "3-11-0"
+          },
+          {
+            "opponent": "Cardinals",
+            "location": "@",
+            "week": "REG17",
+            "date": "Sunday, January 3",
+            "time": "4:05 PM",
+            "opponentRecord": "4-10-0"
+          },
+          {
+            "opponent": "Chiefs",
+            "location": "@",
+            "week": "REG18",
+            "date": null,
+            "time": null,
+            "opponentRecord": "9-5-0"
+          }
+        ],
+        "nextOpponent": {
+          "opponent": "Broncos",
+          "location": "vs",
+          "date": "Sunday, December 20",
+          "time": null
+        }
+      },
+      {
+        "name": "Jets",
+        "conf": "AFC",
+        "top": 3215.25,
+        "record": "5-9",
+        "probability": "",
+        "trend": "0",
+        "trendDirection": "same",
+        "remainingSchedule": [
+          {
+            "opponent": "Cardinals",
+            "location": "@",
+            "week": "REG15",
+            "date": "Sunday, December 20",
+            "time": null,
+            "opponentRecord": "4-10-0"
+          },
+          {
+            "opponent": "Patriots",
+            "location": "vs",
+            "week": "REG16",
+            "date": "Sunday, December 27",
+            "time": "1:00 PM",
+            "opponentRecord": "8-6-0"
+          },
+          {
+            "opponent": "Vikings",
+            "location": "vs",
+            "week": "REG17",
+            "date": "Sunday, January 3",
+            "time": "1:00 PM",
+            "opponentRecord": "10-4-0"
+          },
+          {
+            "opponent": "Bills",
+            "location": "@",
+            "week": "REG18",
+            "date": null,
+            "time": null,
+            "opponentRecord": "12-2-0"
+          }
+        ],
+        "nextOpponent": {
+          "opponent": "Cardinals",
+          "location": "@",
+          "date": "Sunday, December 20",
+          "time": null
+        }
+      },
+      {
         "name": "Ravens",
         "conf": "AFC",
-        "top": 3021.25,
+        "top": 3371.25,
         "record": "4-9-1",
         "probability": "",
         "trend": "0",
@@ -402,7 +402,7 @@
       {
         "name": "Colts",
         "conf": "AFC",
-        "top": 3177.25,
+        "top": 3527.25,
         "record": "4-10",
         "probability": "",
         "trend": "0",
@@ -451,7 +451,7 @@
       {
         "name": "Titans",
         "conf": "AFC",
-        "top": 3333.25,
+        "top": 3683.25,
         "record": "3-11",
         "probability": "",
         "trend": "0",
@@ -500,7 +500,7 @@
       {
         "name": "Chargers",
         "conf": "AFC",
-        "top": 3489.25,
+        "top": 3839.25,
         "record": "2-12",
         "probability": "",
         "trend": "0",
@@ -526,9 +526,9 @@
             "opponent": "Chiefs",
             "location": "vs",
             "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "9-4-0"
+            "date": "Saturday, January 2",
+            "time": "8:00 PM",
+            "opponentRecord": "9-5-0"
           },
           {
             "opponent": "Broncos",
@@ -549,7 +549,7 @@
       {
         "name": "Dolphins",
         "conf": "AFC",
-        "top": 3645.25,
+        "top": 3995.25,
         "record": "1-13",
         "probability": "",
         "trend": "0",
@@ -585,7 +585,7 @@
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "7-6-0"
+            "opponentRecord": "8-6-0"
           }
         ],
         "nextOpponent": {
@@ -600,7 +600,7 @@
       {
         "name": "Cowboys",
         "conf": "NFC",
-        "top": 3021.25,
+        "top": 2903.25,
         "record": "5-9",
         "probability": "",
         "trend": "0",
@@ -649,7 +649,7 @@
       {
         "name": "Buccaneers",
         "conf": "NFC",
-        "top": 3177.25,
+        "top": 3059.25,
         "record": "5-9",
         "probability": "",
         "trend": "0",
@@ -675,8 +675,8 @@
             "opponent": "Rams",
             "location": "vs",
             "week": "REG17",
-            "date": null,
-            "time": null,
+            "date": "Sunday, January 3",
+            "time": "1:00 PM",
             "opponentRecord": "8-6-0"
           },
           {
@@ -698,7 +698,7 @@
       {
         "name": "Cardinals",
         "conf": "NFC",
-        "top": 3333.25,
+        "top": 3215.25,
         "record": "4-10",
         "probability": "",
         "trend": "0",
@@ -747,7 +747,7 @@
       {
         "name": "Falcons",
         "conf": "NFC",
-        "top": 3489.25,
+        "top": 3371.25,
         "record": "4-10",
         "probability": "",
         "trend": "0",
@@ -796,7 +796,7 @@
       {
         "name": "Saints",
         "conf": "NFC",
-        "top": 3645.25,
+        "top": 3527.25,
         "record": "4-10",
         "probability": "",
         "trend": "0",
@@ -845,7 +845,7 @@
       {
         "name": "Eagles",
         "conf": "NFC",
-        "top": 3801.25,
+        "top": 3683.25,
         "record": "4-10",
         "probability": "",
         "trend": "0",
@@ -872,7 +872,7 @@
             "location": "@",
             "week": "REG17",
             "date": "Sunday, January 3",
-            "time": "8:20 PM",
+            "time": "4:25 PM",
             "opponentRecord": "13-1-0"
           },
           {
@@ -969,9 +969,9 @@
             "opponent": "Patriots",
             "location": "@",
             "week": "REG17",
-            "date": null,
-            "time": null,
-            "opponentRecord": "7-6-0"
+            "date": "Sunday, January 3",
+            "time": "8:20 PM",
+            "opponentRecord": "8-6-0"
           },
           {
             "opponent": "Chargers",
@@ -1016,8 +1016,8 @@
             "opponent": "Commanders",
             "location": "vs",
             "week": "REG17",
-            "date": null,
-            "time": null,
+            "date": "Saturday, January 2",
+            "time": "4:30 PM",
             "opponentRecord": "6-7-1"
           },
           {
@@ -1039,7 +1039,7 @@
       {
         "name": "Bengals",
         "record": "9-5",
-        "probability": "97%",
+        "probability": "94%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1085,7 +1085,7 @@
       },
       {
         "name": "Chiefs",
-        "record": "9-4",
+        "record": "9-5",
         "probability": "97%",
         "trend": "0",
         "trendDirection": "same",
@@ -1095,8 +1095,8 @@
             "location": "vs",
             "week": "REG15",
             "date": "Monday, December 21",
-            "time": "8:15 PM",
-            "opponentRecord": "7-6-0"
+            "time": null,
+            "opponentRecord": "8-6-0"
           },
           {
             "opponent": "49ers",
@@ -1110,8 +1110,8 @@
             "opponent": "Chargers",
             "location": "@",
             "week": "REG17",
-            "date": null,
-            "time": null,
+            "date": "Saturday, January 2",
+            "time": "8:00 PM",
             "opponentRecord": "2-12-0"
           },
           {
@@ -1127,13 +1127,13 @@
           "opponent": "Patriots",
           "location": "vs",
           "date": "Monday, December 21",
-          "time": "8:15 PM"
+          "time": null
         }
       },
       {
         "name": "Steelers",
         "record": "8-5-1",
-        "probability": "92%",
+        "probability": "84%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1178,49 +1178,49 @@
         }
       },
       {
-        "name": "Browns",
+        "name": "Patriots",
         "record": "8-6",
-        "probability": "59%",
+        "probability": "80%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
           {
-            "opponent": "Giants",
+            "opponent": "Chiefs",
             "location": "@",
             "week": "REG15",
-            "date": "Sunday, December 20",
+            "date": "Monday, December 21",
             "time": null,
-            "opponentRecord": "8-5-1"
+            "opponentRecord": "9-5-0"
           },
           {
-            "opponent": "Ravens",
+            "opponent": "Jets",
             "location": "@",
             "week": "REG16",
             "date": "Sunday, December 27",
             "time": "1:00 PM",
-            "opponentRecord": "4-9-1"
+            "opponentRecord": "5-9-0"
           },
           {
-            "opponent": "Colts",
+            "opponent": "Broncos",
             "location": "vs",
             "week": "REG17",
             "date": "Sunday, January 3",
-            "time": "1:00 PM",
-            "opponentRecord": "4-10-0"
+            "time": "8:20 PM",
+            "opponentRecord": "11-3-0"
           },
           {
-            "opponent": "Bengals",
-            "location": "@",
+            "opponent": "Dolphins",
+            "location": "vs",
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "9-5-0"
+            "opponentRecord": "1-13-0"
           }
         ],
         "nextOpponent": {
-          "opponent": "Giants",
+          "opponent": "Chiefs",
           "location": "@",
-          "date": "Sunday, December 20",
+          "date": "Monday, December 21",
           "time": null
         }
       }
@@ -1247,14 +1247,14 @@
             "week": "REG16",
             "date": "Sunday, December 27",
             "time": "4:25 PM",
-            "opponentRecord": "9-4-0"
+            "opponentRecord": "9-5-0"
           },
           {
             "opponent": "Eagles",
             "location": "vs",
             "week": "REG17",
             "date": "Sunday, January 3",
-            "time": "8:20 PM",
+            "time": "4:25 PM",
             "opponentRecord": "4-10-0"
           },
           {
@@ -1417,7 +1417,7 @@
       {
         "name": "Lions",
         "record": "11-3",
-        "probability": ">99%",
+        "probability": "99%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1511,7 +1511,7 @@
       {
         "name": "Seahawks",
         "record": "9-5",
-        "probability": "67%",
+        "probability": "66%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1562,198 +1562,198 @@
       "rank": 1,
       "team": "49ers",
       "trend": "0",
-      "blurb": "Right now, there's San Francisco, and there's the rest of the NFL. The 49ers dismantled the Rams again, are the first team to clinch a division title in 2026 and remain the most complete, professional outfit in the sport."
+      "blurb": "The 49ers are the most complete, professional team in the NFL -- a sentence I’ve been writing for weeks. They can be mocked for being the oldest squad, but with age comes experience and a resilience unseen in most other organizations. It sure feels like San Francisco's on an unstoppable march toward Los Angeles and Super Bowl LXI."
     },
     {
       "rank": 2,
       "team": "Bills",
-      "trend": "+3",
-      "blurb": "Finally, the Bills had their backs shoved against a wall and fought back to prove to us that they do, in fact, have the intestinal fortitude to overcome legitimate challenges. The 30-13 deficit Buffalo faced would have doomed lesser teams, but not Josh Allen -- who may have finally broken out of his funk -- and his teammates on Sunday night. That defense still concerns me, though."
+      "trend": "0",
+      "blurb": "Buffalo notched its most impressive victory of the season on Saturday night, snapping the Bears' eight-game win streak by morphing into an offensive machine in the second half and limiting Chicago’s offense long enough for Josh Allen and Co. to erase an early deficit and build a lead. Allen’s return to excellence has made Buffalo into a legitimately intimidating team that has a strong chance of winning the AFC."
     },
     {
       "rank": 3,
       "team": "Bears",
-      "trend": "-1",
-      "blurb": "The Bears have developed a bad habit of playing with their food in recent weeks. That’s not meant to take anything away from the Dolphins, who have proven to be a scrappy team against some of the best opponents the NFL has to offer, but if the Bears want to be among the league’s true elites, they need to handle inferior opponents better than they have in the last month."
+      "trend": "0",
+      "blurb": "Chicago wasn’t a perfect team offensively for four quarters and failed to find a solution against Buffalo’s surging offense on Saturday, leading to a narrow loss that should be valuable for informing where the Bears need to improve going forward. They’re a very good team with room to grow; whether they reach their full potential in January remains to be seen. The Bears don’t deserve to move down, though, because they battled with the No. 2 team and fell short on the road, confirming their standing just beneath the Bills."
     },
     {
       "rank": 4,
-      "team": "Vikings",
-      "trend": "0",
-      "blurb": "Well, the Vikings’ offense was pretty bad on a short week against a Patriots defense that threw a surprise wrinkle into their game plan, with safety Kevin Byard wreaking havoc as a blitzer on multiple occasions. Fortunately, Minnesota's defense remains excellent and managed to deliver a 10-9 win that wasn’t impressive but also didn't necessitate any movement in the Power Rankings."
+      "team": "Lions",
+      "trend": "+1",
+      "blurb": "It’s becoming impossible to not love these Lions, who have plenty of injury-related reasons to crumble yet remain the most consistent squad outside of San Francisco. Dan Campbell’s staff has done an excellent job of adapting amid adversity and maintaining an elite level of production, and Kelvin Sheppard’s defense has transformed into one of the more impressive units in the league, forming a wonderfully complementary team that will be a tough matchup for every future opponent."
     },
     {
       "rank": 5,
-      "team": "Lions",
-      "trend": "+1",
-      "blurb": "The Lions keep suffering key injuries and still remain one of the steadiest teams in the NFL. Recent competition (Atlanta, Tennessee) has made that an easier feat to achieve, but with games at Minnesota, Chicago and Green Bay (plus a home date with the Giants) ahead, we’ll learn over the final month if Detroit can continue sustaining this level of performance amid lineup losses."
+      "team": "Vikings",
+      "trend": "-1",
+      "blurb": "Minnesota drops a spot to No. 5 after falling to the Lions at home in a respectable but disheartening defeat that will likely send the Vikings to a road playoff game on Wild Card Weekend. Their defensive strength is no longer enough to carry them for four quarters, but they’ll be fine if Kevin O’Connell can adjust better in games against top-tier competition. He did that far too late to save his team on Sunday night."
     },
     {
       "rank": 6,
       "team": "Jaguars",
-      "trend": "+2",
-      "blurb": "Jacksonville walloped Pittsburgh in the latter’s fashion. The Jaguars proved they can win in the rain and dominate the physical battle when they want it badly enough. Jacksonville’s defense showed up in a big way, suggesting the unit can round into form at the ideal time as the playoffs loom. One development to keep an eye on, though: Trevor Lawrence was placed in concussion protocol after Monday night's win. Jacksonville visits Houston this coming Sunday."
+      "trend": "0",
+      "blurb": "The Jaguars were forced to play with Quinn Ewers at quarterback on Sunday -- resulting in arguably the biggest drop-off in QB play from starter to backup seen in the NFL this season -- yet they still managed to beat the rival Texans in Houston because of their defensive success. I still have questions about this club’s chances of winning a battle of wills in January, but it demonstrated remarkable resilience in Week 15, securing a second straight AFC South crown and giving coach Liam Coen plenty of reason to celebrate his team afterward."
     },
     {
       "rank": 7,
       "team": "Broncos",
       "trend": "0",
-      "blurb": "Those seeking to poke holes in the Broncos’ Super Bowl prospects will point to Sunday’s narrow win over the Jets as a lackluster showing. Here’s the thing, though: They keep winning games in this fashion. Eventually, it just becomes who a team is, and that’s who the Broncos are, style points be damned.\n\nBroncos vs. Jets Week 14 Recap | NFL Daily\n\n\nGregg Rosenthal, Jourdan Rodrigue and Nick Shook recap the Week 14 matchup between the Broncos and the Jets."
+      "blurb": "I’ve come to accept that the Broncos likely won’t make any of their remaining games easy for their fans, but they’ll likely find a way to emerge victorious. They’ve done it too often over the last year and a half, and on a day in which their defense didn’t carry them, the Broncos still managed to score just enough to defeat a frisky Raiders team on the road. It hasn’t been pretty, but it’s consistently producing the most important results: wins.\n\nBo Nix discusses the phrase going around the locker room: There's just never a doubt\n\n\nDenver Broncos quarterback Bo Nix talks the phrase going around the locker room in Denver."
     },
     {
       "rank": 8,
       "team": "Seahawks",
-      "trend": "+1",
-      "blurb": "Rumors of the Seahawks’ demise were greatly exaggerated -- or that’s how it seems after two straight romps over NFC foes. Quality of opponent must be considered when reviewing Seattle’s Week 13 blowout of Dallas, but the Seahawks’ utter domination of the upstart Giants in the second half sent a clear message to the rest of the league, one delivered by a revived running game and another production explosion from Jaxon Smith-Njigba. If Seattle has truly unlocked its offense, the Seahawks will roll into the playoffs on a heater. With a manageable remaining slate -- contests vs. the Eagles and Panthers, as well as both games against the reeling Rams -- the defending champs could carry a six-game winning streak into the postseason."
+      "trend": "0",
+      "blurb": "After I gave the Seahawks their flowers for morphing back into a team resembling the squad that won Super Bowl LX, Seattle thanked me by coming out flatter than a bike tire that spent the last 15 years in storage. The reigning champs struggled to find a way to stop Joe Milton III and the Eagles’ offense for a significant portion of Saturday's contest. Fortunately, Sam Darnold and the Seahawks’ offense found a rhythm in the second half and did so by looking beyond a heavy reliance on Jaxon Smith-Njigba, an important detail in a late-season victory for these 'Hawks. As long as they start faster in future contests, they’ll return to the playoffs and could make serious noise."
     },
     {
       "rank": 9,
-      "team": "Browns",
-      "trend": "+3",
-      "blurb": "Two straight strong outings from Shedeur Sanders and a largely dominant win over the Falcons have Browns fans walking on air in mid-December. The defense remains this team’s backbone, but the growth Sanders has demonstrated is remarkable and suggests Cleveland just might be in the race for the AFC North all the way to season’s end. It sure feels like this is a squad building toward a playoff appearance."
+      "team": "Panthers",
+      "trend": "+5",
+      "blurb": "The Panthers have scored a total of 97 points over the last two weeks. Their defense even showed up in Week 15, stifling Joe Burrow and the Bengals effectively enough to build a huge lead and cruise to victory. Carolina is flawed defensively, but folks better respect this offense; when it’s rolling, the Panthers are a threat to any and every opponent."
     },
     {
       "rank": 10,
-      "team": "Bengals",
+      "team": "Giants",
       "trend": "+3",
-      "blurb": "The Bengals bounced back from a rough day in Cleveland by finally overcoming inclement weather to vanquish a persistent foe in the Chiefs, doing so by playing opportunistic defense in crucial spots. It’s a win that will invigorate Cincinnati’s fan base and inject newfound belief in the team's Super Bowl aspirations, but there’s little time to take a victory lap in the tight race for the AFC North crown."
+      "blurb": "Past versions of this banged-up Giants team would have quit at halftime of Sunday’s game against the Browns. John Harbaugh’s Giants, however, don’t have “quit” in their vocabulary. New York took the fight to Cleveland in the second half, winning the physical battle in dominant fashion and steamrolling the Browns on the ground. The Giants took control of a contest that nearly got away from them and refused to give it up, proving their toughness in a crucial victory."
     },
     {
       "rank": 11,
-      "team": "Chiefs",
-      "trend": "-8",
-      "blurb": "The Chiefs have dropped two of their last three games by what were essentially single-possession margins (Cincinnati’s fumble recovery for a touchdown in Sunday's defeat was a cherry on top in the final seconds), and they have struggled in various fashions amid those setbacks. Those losses sandwiched a win over a Rams team that is losing reputation points rapidly, making me wonder if K.C. might ultimately be Divisional Round cannon fodder, as opposed to a true Super Bowl contender. Patrick Mahomes has been going through some of his own struggles, too, which obviously doesn’t help the Chiefs' case."
+      "team": "Packers",
+      "trend": "+5",
+      "blurb": "Green Bay bounced back from a heartbreaking Week 14 defeat to Buffalo in a professional manner, taking care of business against a Dolphins team that couldn’t keep up with the Packers’ surprise shift to a quick-fire passing attack and newfound willingness to run the ball. Green Bay dominated time of possession and dispatched the Dolphins with ease, setting up a crucial three-game stretch that will decide whether the Pack reach the playoffs -- and perhaps determine the fate of the current leadership regime."
     },
     {
       "rank": 12,
-      "team": "Steelers",
-      "trend": "-2",
-      "blurb": "After two surprisingly positive performances, the Steelers’ offense returned to form in a rain-soaked loss in which its style should have proven advantageous, but ended up being a weakness. Against Jacksonville, Pittsburgh couldn’t get off the field, couldn’t stop the run and couldn’t sustain drives, inspiring legitimate questions about whether it can hang with the AFC’s upper class."
+      "team": "Browns",
+      "trend": "-3",
+      "blurb": "After two impressive outings, Shedeur Sanders learned the importance of protecting the football in East Rutherford. His three turnovers halted Cleveland’s early momentum, opened the door for the Giants to climb back into the game and short-circuited an offense that was previously enjoying a steady rhythm. The Browns reminded us of their limitations in the 21-13 loss and also revealed that they still cannot stop the run. Getting their tails whipped in the trenches in the second half was as alarming as it was embarrassing. We’ll see if Todd Monken can get his team back on a path to the playoffs, or if Sunday was the beginning of the end."
     },
     {
       "rank": 13,
-      "team": "Giants",
-      "trend": "-2",
-      "blurb": "At long last, the Giants proved to be who some of us thought they were. New York played up to its competition for a half before the wheels fell off against the Seahawks, collapsing under the weight of its own limitations, starting at quarterback. It still seems like the G-Men will likely reach the playoffs -- a very successful outcome for this group in Year 1 under John Harbaugh -- but they finally gave us a real reason to temper expectations."
+      "team": "Patriots",
+      "trend": "+2",
+      "blurb": "Tommy DeVito produced a very sharp performance against the Chiefs on Monday night that included some excellent throws in clutch moments, powering a desperate touchdown drive in the game’s final minute to help the Patriots complete an unlikely comeback victory. That’s your headline, though we should also give kudos to New England’s defense, which remains far from perfect but is improving with each week and got the stops it needed most in the hostile confines of Arrowhead Stadium. Most left the Patriots for dead when Drake Maye went down with a leg injury, but this team has not let that setback shake its confidence. The Pats have rallied around the backup QB and are playing well enough as a team to get the job done -- and may have just positioned themselves for a return to the playoffs."
     },
     {
       "rank": 14,
-      "team": "Panthers",
-      "trend": "+3",
-      "blurb": "At this point, I’ve accepted that Carolina’s offense likes to toy with us like a cat with a stuffed mouse. One week, the Panthers will struggle to produce much of anything against a quality defense, and just six or seven days later, they’ll explode for 52 points. The latter happened Sunday in a divisional game against the Saints, moving Carolina one step closer to a second straight NFC South title while conveniently covering for an abysmal defensive effort. I’m sure we’ll get the opposite showing from the Panthers this week when they host the Bengals, because that’s just who they’ve been this season."
+      "team": "Bengals",
+      "trend": "-4",
+      "blurb": "The Bengals win with explosive plays offensively and are at their best when their defense is creating takeaways. If neither occurs frequently, they’re liable to crumble, much like they did on Sunday, giving up 45 points and appearing uncompetitive in Charlotte. Joe Burrow’s distant stare said it all: Despite notable defensive improvements, the Bengals are still searching for answers in December."
     },
     {
       "rank": 15,
-      "team": "Patriots",
-      "trend": "-1",
-      "blurb": "Thursday night resulted in a tough loss for a remarkably scrappy Patriots group that found new life in its defense while simultaneously losing its offensive firepower. The matchup with Minnesota suggested the game might unfold in such a fashion, but the result still dings the reputation of a team that was pleasantly rising in recent weeks."
+      "team": "Chiefs",
+      "trend": "-4",
+      "blurb": "Kansas City’s offense is officially in trouble, and it’s not just because the passing game isn’t thriving like it did earlier this season. I’m pinning a good portion of the blame on Andy Reid. His crunch-time decisions have been uncharacteristically poor in recent weeks, including in goal-to-go situations and on fourth-and-1 while nursing a four-point lead Monday night. In the latter scenario, Reid seemingly blinked in a staring contest, running from a challenge by calling a pass after Kenneth Walker III was stuffed short of the line to gain on third-and-inches. His team later paid for this decision, losing a second straight game that was certainly winnable. I’m losing confidence in the Chiefs because they don’t seem to be learning from previous miscues and continue suffering the consequences.\n\nTakeaways from Patriots Week 15 'MNF' matchup vs. Chiefs | 'GMFB'\n\n\n\"GMFB\" share their takeaways from the New England Patriots Week 15 \"Monday Night Football\" matchup against the Kansas City Chiefs."
     },
     {
       "rank": 16,
-      "team": "Packers",
-      "trend": "0",
-      "blurb": "There’s no excuse for blowing a 30-13 lead at home on Sunday night. The Packers will likely bounce back this week against the Dolphins, but for a team that clearly has one way of winning (a reliance on Jordan Love and his three-level passing ability) and not much room to deviate, I wonder if Green Bay already surrendered its chance of sneaking into the playoffs.\n\nMatt LaFleur reflects on Sunday loss to Bills\n\n\nGreen Bay Packers head coach Matt LaFleur reflects on loss to Buffalo Bills in Week 14 of the 2026 NFL season."
+      "team": "Rams",
+      "trend": "+3",
+      "blurb": "The Rams need a minor miracle to reach the playoffs at this point, but they deserve some appreciation for how they handled Sunday’s game against the Cowboys. Los Angeles’ defense got after Dak Prescott, minimized Dallas’ passing attack and afforded the Rams’ offense plenty of time to find a rhythm and paper cut its way to 30 points and a desperately needed win at home. Unfortunately, we can very clearly see the Rams’ ceiling, which probably isn’t enough to beat the Seahawks twice in the final three weeks of the regular season."
     },
     {
       "rank": 17,
-      "team": "Buccaneers",
-      "trend": "+3",
-      "blurb": "Baker Mayfield finally delivered a legitimately good performance, powering the Buccaneers to a wild victory that required him to throw an on-the-run bullet to Cade Otton for a touchdown on the final play of the game. The Bucs never would have gotten to that point if not for Mayfield’s resurgence and the heroic, timely plays made by their defense, leaving me curious to see if they can win out and make things interesting both in the NFC South race and for the future of the organization."
+      "team": "Raiders",
+      "trend": "+6",
+      "blurb": "Fresh off an embarrassing showing against the Chargers, Klint Kubiak’s squad picked itself up off the mat, puffed out its chest and proved it wasn’t going down without a fight. The Raiders were game for a four-quarter war with the rival Broncos on Sunday and nearly pulled off the upset before becoming the latest victim of a Bo Nix-led game-winning drive. Fernando Mendoza produced a much better showing, too, and while they didn’t walk away victorious, the Raiders delivered fresh evidence that points toward a bright future under Kubiak."
     },
     {
       "rank": 18,
-      "team": "Commanders",
-      "trend": "+8",
-      "blurb": "The Commanders earned a win they absolutely needed despite totaling just 65 net passing yards. The defense stepped up in crucial moments (see: Sonny Styles’ fourth-quarter interception of his former Ohio State teammate, C.J. Stroud), Jacory Croskey-Merritt got busy on the ground, and Jayden Daniels produced a couple of incredibly timely runs. Washington is 6-6-1 after what felt like a fateful triumph and remains in the hunt for the NFC East title, which I cannot believe I’m typing in mid-December, but here we are."
+      "team": "Jets",
+      "trend": "+3",
+      "blurb": "In a season littered with disappointment, Jets fans deserved a breezy win like this. New York dominated Arizona on Sunday with relative ease, dispatching the Cardinals despite three Geno Smith turnovers. Cade Klubnik even threw his first career touchdown pass. If this kind of play keeps up in the final three games, it just might save Aaron Glenn’s job."
     },
     {
       "rank": 19,
-      "team": "Rams",
-      "trend": "-4",
-      "blurb": "Folks are going to claim I’m too negative and punitive to the Rams after their lopsided loss to the 49ers in Santa Clara. I urge those same folks to review the tape and witness how handcuffed this L.A. team is offensively, and how its difference-making defenders are no longer capable of carrying the Rams’ water against upper-tier competition. We’ve seen this proven over the last two weeks, and with two dates with Seattle still ahead, I think it’s time for Rams fans to start accepting that their dream team might fall short of the postseason."
+      "team": "Steelers",
+      "trend": "-7",
+      "blurb": "Sure, it’s a heated rivalry with Baltimore, but in 2026, Ravens-Steelers is a low-octane version of the blood feud. Pittsburgh might have a superior record to Baltimore, but it didn’t look much different on the same field Sunday, with the slog of a game fittingly ending in a tie. The Steelers’ offense has informed us it's going to struggle on a weekly basis, and if the defense isn’t generating points, many games are going to look like this. The worst part of all: There’s no easy fix, yet this team will remain in the playoff race, a reality that screams “FIRST-ROUND EXIT” in January."
     },
     {
       "rank": 20,
-      "team": "Texans",
+      "team": "Commanders",
       "trend": "-2",
-      "blurb": "In what many (including myself) dubbed the Desperation Bowl, the Texans did their best to find a way to lose yet another close game. Their inability to convert goal-to-go situations (including a rare inaccurate pass from C.J. Stroud on third down) cost them the chance to build enough of a lead to stave off a late Commanders comeback, and their defeat sure felt like a knockout punch for the 2026 season -- and perhaps, stunningly, the coaching tenure of DeMeco Ryans."
+      "blurb": "For as hard as the Commanders have played for Dan Quinn this season, losses like Sunday’s might collectively seal his fate. There’s no excuse for falling to a 3-10 Falcons team at home when any remaining playoff hopes depend on winning as many of the remaining games as possible. Quinn even seemed to realize the significance of this stunning defeat during his postgame press conference, which might stand as the beginning of the end of his tenure in Washington. Hey, at least Sonny Styles shined; at this rate, he might make a late case for Defensive Rookie of the Year."
     },
     {
       "rank": 21,
-      "team": "Jets",
-      "trend": "0",
-      "blurb": "Just when we thought the Jets had graduated from last-second losses, they dropped a new banger on us in Week 14. New York put together an unlikely scoring drive late to take the lead, then watched it disappear when the Jets -- the same team that infamously once had former defensive coordinator Gregg Williams call a Cover 0 blitz with the game on the line -- dialed up a similar, out-of-character blitz, leading to a long Bo Nix completion to Troy Franklin to set up Denver’s game-winning field goal. Bad luck strikes all of us, but when it happens often, it’s more than just unfortunate timing. Perhaps that’s how we’ll recount the Aaron Glenn era when it ends, a finality that seems increasingly likely to come in the next month."
+      "team": "Titans",
+      "trend": "+3",
+      "blurb": "The Titans have become a legitimately fun team to watch in the last month and a half, largely because of Cam Ward, but also because other young contributors are making plays. Ward thrived again Sunday, Anthony Hill Jr. landed one of the most precise Peanut punches you’ll ever see, and Tennessee held on to take down the rival Colts in a game that was way too exciting for a matchup of teams already eliminated from playoff contention."
     },
     {
       "rank": 22,
-      "team": "Colts",
-      "trend": "0",
-      "blurb": "The remainder of this Colts season is all about the future. Is coach Shane Steichen worth retaining? Might Anthony Richardson be capable of developing into a franchise quarterback? Judging by Sunday’s performance, the answer is yes to both. Steichen’s team is clearly still playing hard for him on both sides of the ball, securing a shutout win at Philadelphia by standing tall along the goal line in the game’s final seconds. Richardson produced a number of quality throws in an effort that still wasn’t close to perfect but offered enough glimpses of his potential to warrant continuing this exploration. And above all, good on the Colts for playing competitive football after everything they’ve endured this season."
+      "team": "Saints",
+      "trend": "+4",
+      "blurb": "Look at that: New Orleans took a lead and held on to it on the road! Sunday marked the first time the Saints successfully accomplished that feat since Week 6, and they can thank Chase Young for helping them get there in Tampa. Young’s stat line on Sunday was truly absurd: an interception (nearly returned for a touchdown), a strip sack (in which he ripped the ball from Baker Mayfield’s grasp), another earlier fumble recovery, two tackles and two pressures. His performance in the final 16 minutes swung the game in favor of the Saints, who notched a morale-boosting victory in a season that still seems destined to induce regime change."
     },
     {
       "rank": 23,
-      "team": "Raiders",
-      "trend": "-4",
-      "blurb": "Sunday’s lopsided loss to the Chargers serves a valuable purpose for Raiders fans: This season has been fun, but this team is not as close to reaching the playoffs as we may have thought. At this early stage of the Klint Kubiak era, that’s fine. In fact, this ugly defeat offered more insight into what needs to improve than any of the squad's previous four outings."
+      "team": "Colts",
+      "trend": "-1",
+      "blurb": "I’ve reached a point where a loss to the Titans is no longer an embarrassment. That written, the Colts should be disappointed in themselves after this defeat, in which they were outclassed by Tennessee early and ran out of time before completing their comeback attempt. Anthony Richardson’s audition remains the main reason to watch these Colts, but I’ve also enjoyed seeing other young players seize the moment and give maximum effort for Shane Steichen, who just might hang on to his job after all."
     },
     {
       "rank": 24,
-      "team": "Titans",
-      "trend": "-1",
-      "blurb": "Tennessee is trending in the right direction, starting with Cam Ward’s continued development. The Titans also lost in Detroit in a fashion that doesn’t quite mirror the final score. Because Tennessee’s defense turned in a better performance than we’ve seen in most weeks, it’s a creditable loss. But don’t let the seven-point margin fool you into thinking this was all that close."
+      "team": "Buccaneers",
+      "trend": "-7",
+      "blurb": "When folks conduct an autopsy on the 2026 Buccaneers, they’ll point toward Week 15 as the official cause of death. Tampa Bay imploded on Sunday, surrendering a 17-6 lead and falling to the lowly Saints in a game that all but ensures the Bucs will be in the market for a new coach in January. Baker Mayfield’s latest round of mistakes only added to the disaster that has become the Buccaneers experience this season, underscoring a need for change, including a new offensive coordinator for Mayfield. The 31-year-old quarterback has regressed dramatically in 2026 and will need to be reclaimed in 2027, when his lucrative contract extension kicks in."
     },
     {
       "rank": 25,
-      "team": "Chargers",
-      "trend": "+6",
-      "blurb": "The coordinator-change bump panned out again, and this time, in overwhelmingly emphatic fashion, with Los Angeles destroying Las Vegas, 41-18. Justin Herbert looked much more like himself, throwing three touchdown passes in what was likely as cathartic an experience as it was victorious. A day like this was long overdue for Chargers fans and could be the start of Jim Harbaugh making a case to keep his job.\n\nChargers vs. Raiders Week 14 Recap | NFL Daily\n\n\nGregg Rosenthal, Jourdan Rodrigue and Nick Shook recap the Week 14 matchup between the Chargers and the Raiders."
+      "team": "Texans",
+      "trend": "-5",
+      "blurb": "I’ve now moved into the subset of observers who believe DeMeco Ryans could get fired by season’s end. It would have been preposterous to predict such an outcome at the start of the season, but that’s how dramatically the Texans have regressed in 2026. Sunday’s loss to the Quinn Ewers-led Jaguars represented a new low point for Houston, which can’t point to one primary issue as the culprit. When problems exist in multiple areas, that’s when a full evaluation becomes necessary -- and often results in sweeping changes."
     },
     {
       "rank": 26,
-      "team": "Saints",
-      "trend": "-2",
-      "blurb": "Look, it’s tough to explain how a team gives up 52 points in a game without admitting utter failure. Even the 35 points the Saints scored in the loss to Carolina are only a consolation at this point in a season."
+      "team": "Cowboys",
+      "trend": "+1",
+      "blurb": "We’re now at a point in the season where watching Cowboys games is akin to a Coca-Cola drinker suddenly switching to Diet Coke. These are the Diet Cowboys, a team that has a terrible defense that makes even the most limited offenses (see: the Rams on Sunday) appear respectable, and an offense that is officially incapable of carrying it. The Cowboys have wasted a year of Dak Prescott’s prime and don’t seem to be all that concerned about it, which means we’re in for another three weeks of speculation over Brian Schottenheimer’s job security and where the Cowboys go from here."
     },
     {
       "rank": 27,
-      "team": "Cowboys",
-      "trend": "-2",
-      "blurb": "The Cowboys limped into the bye after delivering their worst showing of the 2026 season, which means we’re setting up for a closely watched final month in which we’ll all wonder whether things can get even worse, or if Brian Schottenheimer can save his job."
+      "team": "Falcons",
+      "trend": "+4",
+      "blurb": "I’ll give the Falcons -- a team rightfully left for dead at this point in the calendar -- credit for giving maximum effort in a game that was otherwise meaningless. Atlanta, in turn, should thank Andy Dalton for finding a few remaining rations of his excellence. The Red Rifle threw the Falcons to a thrilling (and shocking) win over the Commanders on Sunday in Washington, adding Kevin Stefanski to the list of Atlanta coaches who can certainly win games when they no longer matter.\n\nFalcons vs. Commanders Week 15 Recap | NFL Daily\n\n\nGregg Rosenthal, Jourdan Rodrigue and Nick Shook recap the Week 15 matchup between the Falcons and the Commanders."
     },
     {
       "rank": 28,
-      "team": "Cardinals",
-      "trend": "-1",
-      "blurb": "Call me crazy, but I think the Cardinals have a chance to put together a winning streak that also bookends a bye week. Arizona’s wild win over Philadelphia in Week 13 sent the Cards strolling into the week off on a high. We’ll see if those good vibes carry over into their meeting with the Jets."
+      "team": "Eagles",
+      "trend": "+4",
+      "blurb": "Philadelphia produced a very sharp game plan for Joe Milton III on Saturday and caught the Seahawks with a couple of surprise haymakers, positioning the Eagles for a potential upset that would have been destructive for Seattle and delightful for a Philadelphia fan base that had just suffered through a shutout loss to Indianapolis. Inevitably, the Eagles crumbled, but they deserve credit for producing two and a half impressive quarters of football. The alternative -- getting shellacked by a superior team at home on a Saturday in December -- would have been much worse."
     },
     {
       "rank": 29,
       "team": "Ravens",
-      "trend": "+1",
-      "blurb": "The Ravens have now lost eight straight games and descended to a new level of heartbreak on Sunday, losing to the Buccaneers on the final play. It was a wild game, and I want to give Baltimore (and especially rookie receiver Ja’Kobi Lane) credit for battling, but it’s starting to feel like we might not see a Ravens win again this season."
+      "trend": "0",
+      "blurb": "Look, the latest edition of the Ravens-Steelers rivalry was arguably the worst in its history. Neither team could generate much offense, neither looked very competent and neither emerged victorious. Baltimore certainly battled and officially ended its eight-game losing streak, but it occurred in a fashion that doesn't come with joy. Nobody likes a tie, and the only time it’s truly palatable is when it prevents yet another loss. That’s where these Ravens are, though, so they’ll take it, I guess."
     },
     {
       "rank": 30,
-      "team": "Dolphins",
-      "trend": "+2",
-      "blurb": "Despite another loss, Miami deserves credit for competing with the Bears for four quarters, and Kyle McCord deserves praise for breaking 300 passing yards, especially after the Broncos obliterated the Dolphins in Week 13. That’s about it."
+      "team": "Chargers",
+      "trend": "-5",
+      "blurb": "The Chargers made things interesting early on Thursday night against the unquestioned best team in football. They also played conservatively for too long and couldn’t buy a defensive stop until they were trailing by three possessions. Justin Herbert managed to avoid giving away the football, which was encouraging, but the return of Quentin Johnston’s struggles with drops certainly was not."
     },
     {
       "rank": 31,
-      "team": "Falcons",
-      "trend": "-2",
-      "blurb": "Whew, it’s looking bad for the Falcons, a team that cannot get Bijan Robinson going, cannot tackle and looked as if it did not belong on the same field as the Browns for most of Sunday’s loss. Shout out to Drake London for giving maximum effort, though; at least he had a nice day. I wonder how long it will take for Falcons fans to grow tired of Kevin Stefanski’s “gotta play better, gotta coach better” response that he often delivered in his final weeks in Cleveland."
+      "team": "Dolphins",
+      "trend": "-1",
+      "blurb": "It was nice to see Malik Willis return and throw a touchdown pass to Kevin Coleman Jr., who was likely quite thankful to have his starting quarterback back in the lineup. The rest of the loss to Green Bay was a reminder of how far the Dolphins have to go in reconstructing this roster."
     },
     {
       "rank": 32,
-      "team": "Eagles",
+      "team": "Cardinals",
       "trend": "-4",
-      "blurb": "The Eagles produced one of the most incapable showings of any NFL team on Sunday, getting shut out by the Colts and finishing with 168 total yards of offense. Frankly, their inability to execute even the simplest responsibilities was depressing to witness at this stage of the season."
+      "blurb": "The Cardinals have something in their pair of young receivers, Harrison Wallace III and Reggie Virgil, who each scored a touchdown in Sunday’s blowout loss at home. The Cards also have so many problems to solve elsewhere, making me wonder if front-office changes are looming."
     }
   ],
   "powerRankingsSource": {
-    "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season",
-    "week": 15,
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-16-2026-nfl-season",
+    "week": 16,
     "season": 2026
   }
 }
