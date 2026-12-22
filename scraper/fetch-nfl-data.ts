@@ -73,6 +73,8 @@ async function scrape() {
         ]
     });
     const page = await browser.newPage();
+    // Kickoff times are stored in US Eastern time (src/utils/kickoff.ts), whatever the runner's zone.
+    await page.emulateTimezone('America/New_York');
 
     // Set User Agent to avoid detection
     await page.setUserAgent({ userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36' });

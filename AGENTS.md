@@ -111,6 +111,11 @@ The week-8 gate remains in place for playoff projections.
   sections by vertical pixel position via `getBoundingClientRect().top`, infers trend
   direction/probability from nearby text via regex). It is expected to break silently if
   nfl.com changes its markup/layout. `scraper/validate.ts` only checks structure (team counts, 7 seeds, 17 games per team), so a subtly wrong value still gets through.
+- **Kickoff times are stored as published by nfl.com, in US Eastern time** (`"Monday, December 21"` +
+  `"8:15 PM"`; the scraper pins its browser to `America/New_York`). `src/utils/kickoff.ts` converts
+  them to the visitor's time zone and clock (the day can change: a Sunday night game falls on Monday
+  in Europe). Labels stay in English. Schedule rows are rendered in ET with `data-kickoff` and
+  localized by `localizeKickoffs()`; `GameItem`/`FavoriteTeamCard` use `localGameTime()`.
 - `src/utils/team-mapping.ts` maps both `'Tampa Bay'` and `'Tampa Bay Buccaneers'` to
   `'buccaneers'`, matching `src/images/logos/buccaneers.svg`. Keep logo filenames and sprite
   mappings in sync.

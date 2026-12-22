@@ -1,6 +1,7 @@
 import { getScheduleWeekNumber } from "@scraper/config.ts";
 import { getTeamId } from "@/utils/team-mapping.ts";
 import { FAVORITES_KEY, readFavorites } from '@/utils/favorites.ts';
+import { localizeKickoffs } from '@/utils/kickoff.ts';
 
 export function initSeasonSchedule(): void {
     const tabsContainer = document.getElementById("week-tabs")!;
@@ -24,6 +25,7 @@ export function initSeasonSchedule(): void {
         });
     }
 
+    localizeKickoffs(host);
     highlightFavorites();
     window.addEventListener("my-teams-updated", highlightFavorites);
     window.addEventListener("pageshow", highlightFavorites);
@@ -92,6 +94,7 @@ export function initSeasonSchedule(): void {
             // A slower response must never replace a more recently selected week.
             if (requestedWeek !== week) return;
             host.innerHTML = html;
+            localizeKickoffs(host);
             highlightFavorites();
             syncTabs(week);
             statusContainer.hidden = true;

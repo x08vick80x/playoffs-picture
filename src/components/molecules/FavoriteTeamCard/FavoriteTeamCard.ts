@@ -1,6 +1,7 @@
 import type { FavoriteTeam } from '@/types/football.ts';
 import { escapeHtml } from '@/utils/escape-html.ts';
 import { renderLogo } from '@/components/atoms/Logo/Logo.ts';
+import { localGameTime } from '@/utils/kickoff.ts';
 
 export function createFavoriteTeamCard(name: string, team: FavoriteTeam, currentWeek: number) {
     const schedule = team.schedule.filter(game => Number(game.week.replace(/^REG/, '')) >= currentWeek)
@@ -34,10 +35,11 @@ export function createFavoriteTeamCard(name: string, team: FavoriteTeam, current
 
     let nextOppHtml = "";
     if (stats.nextOpp) {
+        const when = localGameTime(stats.nextOpp.date, stats.nextOpp.time);
         nextOppHtml = `
             <span class="favorite-team-card__next-opp-container">
                 <span class="favorite-team-card__next-opp">nxt ${escapeHtml(stats.nextOpp.location)} ${escapeHtml(stats.nextOpp.opponent)}</span>
-                ${stats.nextOpp.date ? `<span class="favorite-team-card__next-opp-date">${escapeHtml(stats.nextOpp.date)}${stats.nextOpp.time ? ` \u2022 ${escapeHtml(stats.nextOpp.time)}` : ""}</span>` : ""}
+                ${when.date ? `<span class="favorite-team-card__next-opp-date">${escapeHtml(when.date)}${when.time ? ` \u2022 ${escapeHtml(when.time)}` : ""}</span>` : ""}
             </span>
         `;
     } else if (stats.isInProjected) {

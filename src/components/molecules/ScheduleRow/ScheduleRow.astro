@@ -2,6 +2,7 @@
 import type { ScheduleMatch } from "@/types/football.ts";
 import TeamRow from "@/components/molecules/TeamRow/TeamRow.astro";
 import { getTeamId } from "@/utils/team-mapping.ts";
+import { kickoffIso } from "@/utils/kickoff.ts";
 
 type Match = ScheduleMatch;
 
@@ -14,6 +15,8 @@ const compactDate = (date?: string | null) => date?.replace(
     /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/g,
     (month) => month.slice(0, 3),
 );
+// Rendered as published (Eastern time), then localized in the browser by localizeKickoffs().
+const kickoff = match.final ? null : kickoffIso(match.date, match.time);
 ---
 
 <div
@@ -21,9 +24,7 @@ const compactDate = (date?: string | null) => date?.replace(
     data-home-team={getTeamId(match.home)}
     data-away-team={getTeamId(match.away)}
 >
-    <span class="schedule-row__date">
-        {compactDate(match.date)}
-    </span>
+    <span class="schedule-row__date" data-kickoff={kickoff} data-kickoff-part={kickoff && "date"}>{compactDate(match.date)}</span>
     <div class="schedule-row__teams">
         <div class="schedule-row__team">
             <TeamRow team={match.away} size="md" showRecord={false} />
@@ -43,6 +44,6 @@ const compactDate = (date?: string | null) => date?.replace(
         </div>
     </div>
     {!match.final && match.time && (
-        <span class="schedule-row__time">{match.time}</span>
+        <time class="schedule-row__time" datetime={kickoff} data-kickoff={kickoff} data-kickoff-part={kickoff && "time"}>{match.time}</time>
     )}
 </div>
