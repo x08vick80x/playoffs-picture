@@ -2,13 +2,10 @@ name: Update NFL Standings
 
 on:
   schedule:
-    # Run at 06:00 UTC (approx 7AM CET) on Friday, Monday, Tuesday
-    # Friday morning (for Thursday Night Football)
-    - cron: '0 6 * * 5'
-    # Monday morning (for Sunday games)
-    - cron: '0 6 * * 1'
-    # Tuesday morning (for Monday Night Football)
-    - cron: '0 6 * * 2'
+    # Every morning at 06:17 UTC (07:17 Paris in winter, 08:17 in summer), after the
+    # previous night's last US game: late in the season there are games almost every day.
+    # Avoid the start of the hour, when GitHub's scheduler is busiest.
+    - cron: '17 6 * * *'
     # Power rankings: Tuesday at 18:17 Paris time in summer (17:17 in winter).
     # Avoid the start of the hour, when GitHub's scheduler is busiest.
     - cron: '17 16 * * 2'
