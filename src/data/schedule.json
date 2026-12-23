@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "currentWeek": 15,
+  "currentWeek": 16,
   "weeks": [
     {
       "week": "REG1",
@@ -2542,117 +2542,33 @@
     }
   ],
   "teamSchedules": {
-    "49ers": [
-      {
-        "opponent": "Chargers",
-        "location": "@",
-        "week": "REG15",
-        "date": "Thursday, December 17",
-        "time": null,
-        "opponentRecord": "2-12-0"
-      },
-      {
-        "opponent": "Chiefs",
-        "location": "@",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "4:25 PM",
-        "opponentRecord": "9-5-0"
-      },
-      {
-        "opponent": "Eagles",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "4:25 PM",
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Cardinals",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-10-0"
-      }
-    ],
-    "Chargers": [
-      {
-        "opponent": "49ers",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Thursday, December 17",
-        "time": null,
-        "opponentRecord": "13-1-0"
-      },
-      {
-        "opponent": "Dolphins",
-        "location": "@",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "1:00 PM",
-        "opponentRecord": "1-13-0"
-      },
-      {
-        "opponent": "Chiefs",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Saturday, January 2",
-        "time": "8:00 PM",
-        "opponentRecord": "9-5-0"
-      },
-      {
-        "opponent": "Broncos",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "11-3-0"
-      }
-    ],
-    "Seahawks": [
+    "Texans": [
       {
         "opponent": "Eagles",
         "location": "@",
-        "week": "REG15",
-        "date": "Saturday, December 19",
-        "time": null,
+        "week": "REG16",
+        "date": "Thursday, December 24",
+        "time": "8:15 PM",
         "opponentRecord": "4-10-0"
       },
       {
-        "opponent": "Rams",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Friday, December 25",
+        "opponent": "Packers",
+        "location": "@",
+        "week": "REG17",
+        "date": "Monday, January 4",
         "time": "8:15 PM",
         "opponentRecord": "8-6-0"
       },
       {
-        "opponent": "Panthers",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Rams",
-        "location": "@",
+        "opponent": "Titans",
+        "location": "vs",
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "8-6-0"
+        "opponentRecord": "3-11-0"
       }
     ],
     "Eagles": [
-      {
-        "opponent": "Seahawks",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Saturday, December 19",
-        "time": null,
-        "opponentRecord": "9-5-0"
-      },
       {
         "opponent": "Texans",
         "location": "vs",
@@ -2678,15 +2594,33 @@
         "opponentRecord": "8-5-1"
       }
     ],
-    "Bears": [
+    "Packers": [
       {
-        "opponent": "Bills",
+        "opponent": "Bears",
         "location": "@",
-        "week": "REG15",
-        "date": "Saturday, December 19",
-        "time": null,
-        "opponentRecord": "12-2-0"
+        "week": "REG16",
+        "date": "Friday, December 25",
+        "time": "1:00 PM",
+        "opponentRecord": "11-3-0"
       },
+      {
+        "opponent": "Texans",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Monday, January 4",
+        "time": "8:15 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Lions",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "11-3-0"
+      }
+    ],
+    "Bears": [
       {
         "opponent": "Packers",
         "location": "vs",
@@ -2714,14 +2648,6 @@
     ],
     "Bills": [
       {
-        "opponent": "Bears",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Saturday, December 19",
-        "time": null,
-        "opponentRecord": "11-3-0"
-      },
-      {
         "opponent": "Broncos",
         "location": "@",
         "week": "REG16",
@@ -2746,15 +2672,85 @@
         "opponentRecord": "5-9-0"
       }
     ],
-    "Bengals": [
+    "Broncos": [
+      {
+        "opponent": "Bills",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Friday, December 25",
+        "time": "4:30 PM",
+        "opponentRecord": "12-2-0"
+      },
+      {
+        "opponent": "Patriots",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "8:20 PM",
+        "opponentRecord": "8-6-0"
+      },
+      {
+        "opponent": "Chargers",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "2-12-0"
+      }
+    ],
+    "Rams": [
+      {
+        "opponent": "Seahawks",
+        "location": "@",
+        "week": "REG16",
+        "date": "Friday, December 25",
+        "time": "8:15 PM",
+        "opponentRecord": "9-5-0"
+      },
+      {
+        "opponent": "Buccaneers",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Seahawks",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "9-5-0"
+      }
+    ],
+    "Seahawks": [
+      {
+        "opponent": "Rams",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Friday, December 25",
+        "time": "8:15 PM",
+        "opponentRecord": "8-6-0"
+      },
       {
         "opponent": "Panthers",
         "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
         "opponentRecord": "8-6-0"
       },
+      {
+        "opponent": "Rams",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-6-0"
+      }
+    ],
+    "Bengals": [
       {
         "opponent": "Colts",
         "location": "@",
@@ -2774,6 +2770,136 @@
       {
         "opponent": "Browns",
         "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-6-0"
+      }
+    ],
+    "Colts": [
+      {
+        "opponent": "Bengals",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Saturday, December 26",
+        "time": "4:30 PM",
+        "opponentRecord": "9-5-0"
+      },
+      {
+        "opponent": "Browns",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "8-6-0"
+      },
+      {
+        "opponent": "Jaguars",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "10-4-0"
+      }
+    ],
+    "Commanders": [
+      {
+        "opponent": "Vikings",
+        "location": "@",
+        "week": "REG16",
+        "date": "Saturday, December 26",
+        "time": "8:00 PM",
+        "opponentRecord": "10-4-0"
+      },
+      {
+        "opponent": "Jaguars",
+        "location": "@",
+        "week": "REG17",
+        "date": "Saturday, January 2",
+        "time": "4:30 PM",
+        "opponentRecord": "10-4-0"
+      },
+      {
+        "opponent": "Cowboys",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "5-9-0"
+      }
+    ],
+    "Vikings": [
+      {
+        "opponent": "Commanders",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Saturday, December 26",
+        "time": "8:00 PM",
+        "opponentRecord": "6-7-1"
+      },
+      {
+        "opponent": "Jets",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Bears",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "11-3-0"
+      }
+    ],
+    "Buccaneers": [
+      {
+        "opponent": "Falcons",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "1:00 PM",
+        "opponentRecord": "4-10-0"
+      },
+      {
+        "opponent": "Rams",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "8-6-0"
+      },
+      {
+        "opponent": "Saints",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-10-0"
+      }
+    ],
+    "Falcons": [
+      {
+        "opponent": "Buccaneers",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "1:00 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Saints",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "4-10-0"
+      },
+      {
+        "opponent": "Panthers",
+        "location": "@",
         "week": "REG18",
         "date": null,
         "time": null,
@@ -2782,14 +2908,6 @@
     ],
     "Panthers": [
       {
-        "opponent": "Bengals",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "9-5-0"
-      },
-      {
         "opponent": "Steelers",
         "location": "@",
         "week": "REG16",
@@ -2814,151 +2932,33 @@
         "opponentRecord": "4-10-0"
       }
     ],
-    "Dolphins": [
+    "Steelers": [
       {
-        "opponent": "Packers",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Chargers",
+        "opponent": "Panthers",
         "location": "vs",
         "week": "REG16",
         "date": "Sunday, December 27",
         "time": "1:00 PM",
-        "opponentRecord": "2-12-0"
-      },
-      {
-        "opponent": "Bills",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "12-2-0"
-      },
-      {
-        "opponent": "Patriots",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-6-0"
-      }
-    ],
-    "Packers": [
-      {
-        "opponent": "Dolphins",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "1-13-0"
-      },
-      {
-        "opponent": "Bears",
-        "location": "@",
-        "week": "REG16",
-        "date": "Friday, December 25",
-        "time": "1:00 PM",
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Texans",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Monday, January 4",
-        "time": "8:15 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Lions",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "11-3-0"
-      }
-    ],
-    "Jaguars": [
-      {
-        "opponent": "Texans",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Cowboys",
-        "location": "@",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "8:20 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Commanders",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Saturday, January 2",
-        "time": "4:30 PM",
-        "opponentRecord": "6-7-1"
-      },
-      {
-        "opponent": "Colts",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-10-0"
-      }
-    ],
-    "Texans": [
-      {
-        "opponent": "Jaguars",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Eagles",
-        "location": "@",
-        "week": "REG16",
-        "date": "Thursday, December 24",
-        "time": "8:15 PM",
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Packers",
-        "location": "@",
-        "week": "REG17",
-        "date": "Monday, January 4",
-        "time": "8:15 PM",
         "opponentRecord": "8-6-0"
       },
       {
         "opponent": "Titans",
-        "location": "vs",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "3-11-0"
+      },
+      {
+        "opponent": "Ravens",
+        "location": "@",
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "3-11-0"
+        "opponentRecord": "4-9-1"
       }
     ],
     "Browns": [
-      {
-        "opponent": "Giants",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "8-5-1"
-      },
       {
         "opponent": "Ravens",
         "location": "@",
@@ -2984,49 +2984,7 @@
         "opponentRecord": "9-5-0"
       }
     ],
-    "Giants": [
-      {
-        "opponent": "Browns",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Lions",
-        "location": "@",
-        "week": "REG16",
-        "date": "Monday, December 28",
-        "time": "8:15 PM",
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Cowboys",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Eagles",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-10-0"
-      }
-    ],
     "Ravens": [
-      {
-        "opponent": "Steelers",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "8-5-1"
-      },
       {
         "opponent": "Browns",
         "location": "vs",
@@ -3052,287 +3010,59 @@
         "opponentRecord": "8-5-1"
       }
     ],
-    "Steelers": [
+    "Chargers": [
       {
-        "opponent": "Ravens",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "4-9-1"
-      },
-      {
-        "opponent": "Panthers",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "1:00 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Titans",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "3-11-0"
-      },
-      {
-        "opponent": "Ravens",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-9-1"
-      }
-    ],
-    "Saints": [
-      {
-        "opponent": "Buccaneers",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Cardinals",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "1:00 PM",
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Falcons",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Buccaneers",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "5-9-0"
-      }
-    ],
-    "Buccaneers": [
-      {
-        "opponent": "Saints",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Falcons",
+        "opponent": "Dolphins",
         "location": "@",
         "week": "REG16",
         "date": "Sunday, December 27",
         "time": "1:00 PM",
-        "opponentRecord": "4-10-0"
+        "opponentRecord": "1-13-0"
       },
       {
-        "opponent": "Rams",
+        "opponent": "Chiefs",
         "location": "vs",
         "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Saints",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-10-0"
-      }
-    ],
-    "Colts": [
-      {
-        "opponent": "Titans",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "3-11-0"
-      },
-      {
-        "opponent": "Bengals",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Saturday, December 26",
-        "time": "4:30 PM",
+        "date": "Saturday, January 2",
+        "time": "8:00 PM",
         "opponentRecord": "9-5-0"
       },
       {
-        "opponent": "Browns",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Jaguars",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "10-4-0"
-      }
-    ],
-    "Titans": [
-      {
-        "opponent": "Colts",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Raiders",
-        "location": "@",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "4:05 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Steelers",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-5-1"
-      },
-      {
-        "opponent": "Texans",
+        "opponent": "Broncos",
         "location": "@",
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "5-9-0"
+        "opponentRecord": "11-3-0"
       }
     ],
-    "Falcons": [
+    "Dolphins": [
       {
-        "opponent": "Commanders",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "6-7-1"
-      },
-      {
-        "opponent": "Buccaneers",
+        "opponent": "Chargers",
         "location": "vs",
         "week": "REG16",
         "date": "Sunday, December 27",
         "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Saints",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Panthers",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-6-0"
-      }
-    ],
-    "Commanders": [
-      {
-        "opponent": "Falcons",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Vikings",
-        "location": "@",
-        "week": "REG16",
-        "date": "Saturday, December 26",
-        "time": "8:00 PM",
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Jaguars",
-        "location": "@",
-        "week": "REG17",
-        "date": "Saturday, January 2",
-        "time": "4:30 PM",
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Cowboys",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "5-9-0"
-      }
-    ],
-    "Jets": [
-      {
-        "opponent": "Cardinals",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "4-10-0"
-      },
-      {
-        "opponent": "Patriots",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "1:00 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Vikings",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "10-4-0"
+        "opponentRecord": "2-12-0"
       },
       {
         "opponent": "Bills",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "12-2-0"
+      },
+      {
+        "opponent": "Patriots",
         "location": "@",
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "12-2-0"
+        "opponentRecord": "8-6-0"
       }
     ],
     "Cardinals": [
-      {
-        "opponent": "Jets",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
       {
         "opponent": "Saints",
         "location": "@",
@@ -3358,219 +3088,33 @@
         "opponentRecord": "13-1-0"
       }
     ],
-    "Cowboys": [
-      {
-        "opponent": "Rams",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Jaguars",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "8:20 PM",
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Giants",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-5-1"
-      },
-      {
-        "opponent": "Commanders",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "6-7-1"
-      }
-    ],
-    "Rams": [
-      {
-        "opponent": "Cowboys",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Seahawks",
-        "location": "@",
-        "week": "REG16",
-        "date": "Friday, December 25",
-        "time": "8:15 PM",
-        "opponentRecord": "9-5-0"
-      },
-      {
-        "opponent": "Buccaneers",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Seahawks",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "9-5-0"
-      }
-    ],
-    "Broncos": [
-      {
-        "opponent": "Raiders",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Bills",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Friday, December 25",
-        "time": "4:30 PM",
-        "opponentRecord": "12-2-0"
-      },
-      {
-        "opponent": "Patriots",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "8:20 PM",
-        "opponentRecord": "8-6-0"
-      },
-      {
-        "opponent": "Chargers",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "2-12-0"
-      }
-    ],
-    "Raiders": [
-      {
-        "opponent": "Broncos",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Titans",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Sunday, December 27",
-        "time": "4:05 PM",
-        "opponentRecord": "3-11-0"
-      },
+    "Saints": [
       {
         "opponent": "Cardinals",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "4:05 PM",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "1:00 PM",
         "opponentRecord": "4-10-0"
       },
       {
-        "opponent": "Chiefs",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "9-5-0"
-      }
-    ],
-    "Lions": [
-      {
-        "opponent": "Vikings",
-        "location": "@",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Giants",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Monday, December 28",
-        "time": "8:15 PM",
-        "opponentRecord": "8-5-1"
-      },
-      {
-        "opponent": "Bears",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "4:25 PM",
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Packers",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-6-0"
-      }
-    ],
-    "Vikings": [
-      {
-        "opponent": "Lions",
-        "location": "vs",
-        "week": "REG15",
-        "date": "Sunday, December 20",
-        "time": null,
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Commanders",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Saturday, December 26",
-        "time": "8:00 PM",
-        "opponentRecord": "6-7-1"
-      },
-      {
-        "opponent": "Jets",
+        "opponent": "Falcons",
         "location": "@",
         "week": "REG17",
         "date": "Sunday, January 3",
         "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
+        "opponentRecord": "4-10-0"
       },
       {
-        "opponent": "Bears",
+        "opponent": "Buccaneers",
         "location": "vs",
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "11-3-0"
+        "opponentRecord": "5-9-0"
       }
     ],
     "Patriots": [
-      {
-        "opponent": "Chiefs",
-        "location": "@",
-        "week": "REG15",
-        "date": "Monday, December 21",
-        "time": null,
-        "opponentRecord": "9-5-0"
-      },
       {
         "opponent": "Jets",
         "location": "@",
@@ -3596,15 +3140,111 @@
         "opponentRecord": "1-13-0"
       }
     ],
-    "Chiefs": [
+    "Jets": [
       {
         "opponent": "Patriots",
         "location": "vs",
-        "week": "REG15",
-        "date": "Monday, December 21",
-        "time": null,
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "1:00 PM",
         "opponentRecord": "8-6-0"
       },
+      {
+        "opponent": "Vikings",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "10-4-0"
+      },
+      {
+        "opponent": "Bills",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "12-2-0"
+      }
+    ],
+    "Titans": [
+      {
+        "opponent": "Raiders",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "4:05 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Steelers",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "8-5-1"
+      },
+      {
+        "opponent": "Texans",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "5-9-0"
+      }
+    ],
+    "Raiders": [
+      {
+        "opponent": "Titans",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "4:05 PM",
+        "opponentRecord": "3-11-0"
+      },
+      {
+        "opponent": "Cardinals",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "4:05 PM",
+        "opponentRecord": "4-10-0"
+      },
+      {
+        "opponent": "Chiefs",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "9-5-0"
+      }
+    ],
+    "49ers": [
+      {
+        "opponent": "Chiefs",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "4:25 PM",
+        "opponentRecord": "9-5-0"
+      },
+      {
+        "opponent": "Eagles",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "4:25 PM",
+        "opponentRecord": "4-10-0"
+      },
+      {
+        "opponent": "Cardinals",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-10-0"
+      }
+    ],
+    "Chiefs": [
       {
         "opponent": "49ers",
         "location": "vs",
@@ -3628,6 +3268,110 @@
         "date": null,
         "time": null,
         "opponentRecord": "5-9-0"
+      }
+    ],
+    "Jaguars": [
+      {
+        "opponent": "Cowboys",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "8:20 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Commanders",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Saturday, January 2",
+        "time": "4:30 PM",
+        "opponentRecord": "6-7-1"
+      },
+      {
+        "opponent": "Colts",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-10-0"
+      }
+    ],
+    "Cowboys": [
+      {
+        "opponent": "Jaguars",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": "8:20 PM",
+        "opponentRecord": "10-4-0"
+      },
+      {
+        "opponent": "Giants",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "8-5-1"
+      },
+      {
+        "opponent": "Commanders",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "6-7-1"
+      }
+    ],
+    "Giants": [
+      {
+        "opponent": "Lions",
+        "location": "@",
+        "week": "REG16",
+        "date": "Monday, December 28",
+        "time": "8:15 PM",
+        "opponentRecord": "11-3-0"
+      },
+      {
+        "opponent": "Cowboys",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "5-9-0"
+      },
+      {
+        "opponent": "Eagles",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-10-0"
+      }
+    ],
+    "Lions": [
+      {
+        "opponent": "Giants",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Monday, December 28",
+        "time": "8:15 PM",
+        "opponentRecord": "8-5-1"
+      },
+      {
+        "opponent": "Bears",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "4:25 PM",
+        "opponentRecord": "11-3-0"
+      },
+      {
+        "opponent": "Packers",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-6-0"
       }
     ]
   }
