@@ -67,7 +67,7 @@
             "week": "REG17",
             "date": "Monday, January 4",
             "time": "8:15 PM",
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "6-9-0"
           },
           {
             "opponent": "Lions",
@@ -175,7 +175,7 @@
         "name": "Texans",
         "conf": "AFC",
         "top": 2903.25,
-        "record": "5-9",
+        "record": "6-9",
         "probability": "",
         "trend": "0",
         "trendDirection": "same",
@@ -185,8 +185,8 @@
             "location": "@",
             "week": "REG16",
             "date": "Thursday, December 24",
-            "time": "8:15 PM",
-            "opponentRecord": "4-10-0"
+            "time": null,
+            "opponentRecord": "4-11-0"
           },
           {
             "opponent": "Packers",
@@ -209,7 +209,7 @@
           "opponent": "Eagles",
           "location": "@",
           "date": "Thursday, December 24",
-          "time": "8:15 PM"
+          "time": null
         }
       },
       {
@@ -407,7 +407,7 @@
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "6-9-0"
           }
         ],
         "nextOpponent": {
@@ -710,7 +710,7 @@
         "name": "Eagles",
         "conf": "NFC",
         "top": 3683.25,
-        "record": "4-10",
+        "record": "4-11",
         "probability": "",
         "trend": "0",
         "trendDirection": "same",
@@ -720,8 +720,8 @@
             "location": "vs",
             "week": "REG16",
             "date": "Thursday, December 24",
-            "time": "8:15 PM",
-            "opponentRecord": "5-9-0"
+            "time": null,
+            "opponentRecord": "6-9-0"
           },
           {
             "opponent": "49ers",
@@ -744,7 +744,7 @@
           "opponent": "Texans",
           "location": "vs",
           "date": "Thursday, December 24",
-          "time": "8:15 PM"
+          "time": null
         }
       }
     ]
@@ -1047,7 +1047,7 @@
             "week": "REG17",
             "date": "Sunday, January 3",
             "time": "4:25 PM",
-            "opponentRecord": "4-10-0"
+            "opponentRecord": "4-11-0"
           },
           {
             "opponent": "Cardinals",
@@ -1133,7 +1133,7 @@
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "4-10-0"
+            "opponentRecord": "4-11-0"
           }
         ],
         "nextOpponent": {
@@ -1263,7 +1263,7 @@
       {
         "name": "Seahawks",
         "record": "9-5",
-        "probability": "35%",
+        "probability": "37%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
