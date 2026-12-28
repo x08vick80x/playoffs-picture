@@ -2097,15 +2097,6 @@
       "week": "REG16",
       "matches": [
         {
-          "home": "Cowboys",
-          "away": "Jaguars",
-          "date": null,
-          "time": null,
-          "final": false,
-          "awayScore": null,
-          "homeScore": null
-        },
-        {
           "home": "Lions",
           "away": "Giants",
           "date": "Monday, December 28",
@@ -2239,6 +2230,15 @@
           "final": true,
           "awayScore": 9,
           "homeScore": 20
+        },
+        {
+          "home": "Cowboys",
+          "away": "Jaguars",
+          "date": "Sunday, December 27",
+          "time": null,
+          "final": true,
+          "awayScore": 30,
+          "homeScore": 24
         }
       ]
     },
@@ -2542,58 +2542,6 @@
     }
   ],
   "teamSchedules": {
-    "Jaguars": [
-      {
-        "opponent": "Cowboys",
-        "location": "@",
-        "week": "REG16",
-        "date": null,
-        "time": null,
-        "opponentRecord": "5-9-0"
-      },
-      {
-        "opponent": "Commanders",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Saturday, January 2",
-        "time": "4:30 PM",
-        "opponentRecord": "7-7-1"
-      },
-      {
-        "opponent": "Colts",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-11-0"
-      }
-    ],
-    "Cowboys": [
-      {
-        "opponent": "Jaguars",
-        "location": "vs",
-        "week": "REG16",
-        "date": null,
-        "time": null,
-        "opponentRecord": "10-4-0"
-      },
-      {
-        "opponent": "Giants",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "8-5-1"
-      },
-      {
-        "opponent": "Commanders",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "7-7-1"
-      }
-    ],
     "Giants": [
       {
         "opponent": "Lions",
@@ -2609,7 +2557,7 @@
         "week": "REG17",
         "date": "Sunday, January 3",
         "time": "1:00 PM",
-        "opponentRecord": "5-9-0"
+        "opponentRecord": "5-10-0"
       },
       {
         "opponent": "Eagles",
@@ -2903,7 +2851,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "10-4-0"
+        "opponentRecord": "11-4-0"
       }
     ],
     "Commanders": [
@@ -2921,7 +2869,7 @@
         "week": "REG17",
         "date": "Saturday, January 2",
         "time": "4:30 PM",
-        "opponentRecord": "10-4-0"
+        "opponentRecord": "11-4-0"
       },
       {
         "opponent": "Cowboys",
@@ -2929,7 +2877,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "5-9-0"
+        "opponentRecord": "5-10-0"
       }
     ],
     "Vikings": [
@@ -3372,6 +3320,58 @@
         "date": null,
         "time": null,
         "opponentRecord": "6-9-0"
+      }
+    ],
+    "Jaguars": [
+      {
+        "opponent": "Cowboys",
+        "location": "@",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": null,
+        "opponentRecord": "5-10-0"
+      },
+      {
+        "opponent": "Commanders",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Saturday, January 2",
+        "time": "4:30 PM",
+        "opponentRecord": "7-7-1"
+      },
+      {
+        "opponent": "Colts",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-11-0"
+      }
+    ],
+    "Cowboys": [
+      {
+        "opponent": "Jaguars",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Sunday, December 27",
+        "time": null,
+        "opponentRecord": "11-4-0"
+      },
+      {
+        "opponent": "Giants",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "8-5-1"
+      },
+      {
+        "opponent": "Commanders",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "7-7-1"
       }
     ]
   }

@@ -67,7 +67,7 @@
             "week": "REG17",
             "date": "Saturday, January 2",
             "time": "4:30 PM",
-            "opponentRecord": "10-4-0"
+            "opponentRecord": "11-4-0"
           },
           {
             "opponent": "Cowboys",
@@ -75,7 +75,7 @@
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "5-10-0"
           }
         ],
         "nextOpponent": {
@@ -131,7 +131,7 @@
         "conf": "NFC",
         "top": 2512.25,
         "record": "8-7",
-        "probability": "3%",
+        "probability": "4%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -366,7 +366,7 @@
             "week": "REG18",
             "date": null,
             "time": null,
-            "opponentRecord": "10-4-0"
+            "opponentRecord": "11-4-0"
           }
         ],
         "nextOpponent": {
@@ -546,7 +546,7 @@
         "name": "Cowboys",
         "conf": "NFC",
         "top": 3213.25,
-        "record": "5-9",
+        "record": "5-10",
         "probability": "",
         "trend": "0",
         "trendDirection": "same",
@@ -555,9 +555,9 @@
             "opponent": "Jaguars",
             "location": "vs",
             "week": "REG16",
-            "date": null,
+            "date": "Sunday, December 27",
             "time": null,
-            "opponentRecord": "10-4-0"
+            "opponentRecord": "11-4-0"
           },
           {
             "opponent": "Giants",
@@ -579,7 +579,7 @@
         "nextOpponent": {
           "opponent": "Jaguars",
           "location": "vs",
-          "date": null,
+          "date": "Sunday, December 27",
           "time": null
         }
       },
@@ -831,7 +831,7 @@
       },
       {
         "name": "Jaguars",
-        "record": "10-4",
+        "record": "11-4",
         "probability": "Clinched",
         "trend": "0",
         "trendDirection": "same",
@@ -840,9 +840,9 @@
             "opponent": "Cowboys",
             "location": "@",
             "week": "REG16",
-            "date": null,
+            "date": "Sunday, December 27",
             "time": null,
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "5-10-0"
           },
           {
             "opponent": "Commanders",
@@ -864,7 +864,7 @@
         "nextOpponent": {
           "opponent": "Cowboys",
           "location": "@",
-          "date": null,
+          "date": "Sunday, December 27",
           "time": null
         }
       },
@@ -949,7 +949,7 @@
       {
         "name": "Steelers",
         "record": "8-6-1",
-        "probability": "82%",
+        "probability": "81%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -988,7 +988,7 @@
       {
         "name": "Patriots",
         "record": "8-7",
-        "probability": "79%",
+        "probability": "80%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1125,7 +1125,7 @@
             "week": "REG17",
             "date": "Sunday, January 3",
             "time": "1:00 PM",
-            "opponentRecord": "5-9-0"
+            "opponentRecord": "5-10-0"
           },
           {
             "opponent": "Eagles",
@@ -1224,7 +1224,7 @@
       {
         "name": "Vikings",
         "record": "10-5",
-        "probability": "97%",
+        "probability": "96%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
