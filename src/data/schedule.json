@@ -2097,15 +2097,6 @@
       "week": "REG16",
       "matches": [
         {
-          "home": "Lions",
-          "away": "Giants",
-          "date": "Monday, December 28",
-          "time": "8:15 PM",
-          "final": false,
-          "awayScore": null,
-          "homeScore": null
-        },
-        {
           "home": "Eagles",
           "away": "Texans",
           "date": "Thursday, December 24",
@@ -2239,6 +2230,15 @@
           "final": true,
           "awayScore": 30,
           "homeScore": 24
+        },
+        {
+          "home": "Lions",
+          "away": "Giants",
+          "date": "Monday, December 28",
+          "time": null,
+          "final": true,
+          "awayScore": 10,
+          "homeScore": 17
         }
       ]
     },
@@ -2542,58 +2542,6 @@
     }
   ],
   "teamSchedules": {
-    "Giants": [
-      {
-        "opponent": "Lions",
-        "location": "@",
-        "week": "REG16",
-        "date": "Monday, December 28",
-        "time": "8:15 PM",
-        "opponentRecord": "11-3-0"
-      },
-      {
-        "opponent": "Cowboys",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "1:00 PM",
-        "opponentRecord": "5-10-0"
-      },
-      {
-        "opponent": "Eagles",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "4-11-0"
-      }
-    ],
-    "Lions": [
-      {
-        "opponent": "Giants",
-        "location": "vs",
-        "week": "REG16",
-        "date": "Monday, December 28",
-        "time": "8:15 PM",
-        "opponentRecord": "8-5-1"
-      },
-      {
-        "opponent": "Bears",
-        "location": "@",
-        "week": "REG17",
-        "date": "Sunday, January 3",
-        "time": "4:25 PM",
-        "opponentRecord": "12-3-0"
-      },
-      {
-        "opponent": "Packers",
-        "location": "@",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-7-0"
-      }
-    ],
     "Texans": [
       {
         "opponent": "Eagles",
@@ -2643,7 +2591,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "8-5-1"
+        "opponentRecord": "8-6-1"
       }
     ],
     "Packers": [
@@ -2669,7 +2617,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "11-3-0"
+        "opponentRecord": "12-3-0"
       }
     ],
     "Bears": [
@@ -2687,7 +2635,7 @@
         "week": "REG17",
         "date": "Sunday, January 3",
         "time": "4:25 PM",
-        "opponentRecord": "11-3-0"
+        "opponentRecord": "12-3-0"
       },
       {
         "opponent": "Vikings",
@@ -3363,7 +3311,7 @@
         "week": "REG17",
         "date": "Sunday, January 3",
         "time": "1:00 PM",
-        "opponentRecord": "8-5-1"
+        "opponentRecord": "8-6-1"
       },
       {
         "opponent": "Commanders",
@@ -3372,6 +3320,58 @@
         "date": null,
         "time": null,
         "opponentRecord": "7-7-1"
+      }
+    ],
+    "Giants": [
+      {
+        "opponent": "Lions",
+        "location": "@",
+        "week": "REG16",
+        "date": "Monday, December 28",
+        "time": null,
+        "opponentRecord": "12-3-0"
+      },
+      {
+        "opponent": "Cowboys",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "1:00 PM",
+        "opponentRecord": "5-10-0"
+      },
+      {
+        "opponent": "Eagles",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "4-11-0"
+      }
+    ],
+    "Lions": [
+      {
+        "opponent": "Giants",
+        "location": "vs",
+        "week": "REG16",
+        "date": "Monday, December 28",
+        "time": null,
+        "opponentRecord": "8-6-1"
+      },
+      {
+        "opponent": "Bears",
+        "location": "@",
+        "week": "REG17",
+        "date": "Sunday, January 3",
+        "time": "4:25 PM",
+        "opponentRecord": "12-3-0"
+      },
+      {
+        "opponent": "Packers",
+        "location": "@",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-7-0"
       }
     ]
   }

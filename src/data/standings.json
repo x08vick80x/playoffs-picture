@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:35:57.186Z",
+  "lastUpdated": "2026-12-29T14:59:08.997Z",
   "AFC": [
     {
       "seed": "1",
@@ -113,20 +113,20 @@
     },
     {
       "seed": "3",
-      "team": "N.Y. Giants",
-      "record": "8-5-1",
-      "status": ""
-    },
-    {
-      "seed": "4",
       "team": "Carolina",
       "record": "9-6-0",
       "status": ""
     },
     {
+      "seed": "4",
+      "team": "N.Y. Giants",
+      "record": "8-6-1",
+      "status": ""
+    },
+    {
       "seed": "5",
       "team": "Detroit",
-      "record": "11-3-0",
+      "record": "12-3-0",
       "status": ""
     },
     {
