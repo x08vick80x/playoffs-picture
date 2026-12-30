@@ -6,7 +6,7 @@
         "conf": "AFC",
         "top": 2512.25,
         "record": "8-7",
-        "probability": "38%",
+        "probability": "8%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -49,7 +49,7 @@
         "conf": "NFC",
         "top": 2820.25,
         "record": "7-7-1",
-        "probability": "21%",
+        "probability": "11%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -86,52 +86,11 @@
         }
       },
       {
-        "name": "Packers",
-        "conf": "NFC",
-        "top": 2666.25,
-        "record": "8-7",
-        "probability": "6%",
-        "trend": "0",
-        "trendDirection": "same",
-        "remainingSchedule": [
-          {
-            "opponent": "Bears",
-            "location": "@",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "12-3-0"
-          },
-          {
-            "opponent": "Texans",
-            "location": "vs",
-            "week": "REG17",
-            "date": "Monday, January 4",
-            "time": "8:15 PM",
-            "opponentRecord": "6-9-0"
-          },
-          {
-            "opponent": "Lions",
-            "location": "vs",
-            "week": "REG18",
-            "date": null,
-            "time": null,
-            "opponentRecord": "12-3-0"
-          }
-        ],
-        "nextOpponent": {
-          "opponent": "Bears",
-          "location": "@",
-          "date": "Friday, December 25",
-          "time": null
-        }
-      },
-      {
         "name": "Rams",
         "conf": "NFC",
         "top": 2512.25,
         "record": "8-7",
-        "probability": "3%",
+        "probability": "<1%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -162,6 +121,47 @@
         ],
         "nextOpponent": {
           "opponent": "Seahawks",
+          "location": "@",
+          "date": "Friday, December 25",
+          "time": null
+        }
+      },
+      {
+        "name": "Packers",
+        "conf": "NFC",
+        "top": 2666.25,
+        "record": "8-7",
+        "probability": "<1%",
+        "trend": "0",
+        "trendDirection": "same",
+        "remainingSchedule": [
+          {
+            "opponent": "Bears",
+            "location": "@",
+            "week": "REG16",
+            "date": "Friday, December 25",
+            "time": null,
+            "opponentRecord": "12-3-0"
+          },
+          {
+            "opponent": "Texans",
+            "location": "vs",
+            "week": "REG17",
+            "date": "Monday, January 4",
+            "time": "8:15 PM",
+            "opponentRecord": "6-9-0"
+          },
+          {
+            "opponent": "Lions",
+            "location": "vs",
+            "week": "REG18",
+            "date": null,
+            "time": null,
+            "opponentRecord": "12-3-0"
+          }
+        ],
+        "nextOpponent": {
+          "opponent": "Bears",
           "location": "@",
           "date": "Friday, December 25",
           "time": null
@@ -871,7 +871,7 @@
       {
         "name": "Bengals",
         "record": "10-5",
-        "probability": ">99%",
+        "probability": "98%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -949,7 +949,7 @@
       {
         "name": "Steelers",
         "record": "8-6-1",
-        "probability": "81%",
+        "probability": "66%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -988,7 +988,7 @@
       {
         "name": "Patriots",
         "record": "8-7",
-        "probability": "81%",
+        "probability": "74%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1146,7 +1146,7 @@
       {
         "name": "Giants",
         "record": "8-6-1",
-        "probability": "79%",
+        "probability": "66%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1224,7 +1224,7 @@
       {
         "name": "Vikings",
         "record": "10-5",
-        "probability": "97%",
+        "probability": "90%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
@@ -1263,7 +1263,7 @@
       {
         "name": "Seahawks",
         "record": "10-5",
-        "probability": "94%",
+        "probability": "84%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
