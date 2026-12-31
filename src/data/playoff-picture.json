@@ -6,18 +6,10 @@
         "conf": "AFC",
         "top": 2512.25,
         "record": "8-7",
-        "probability": "8%",
+        "probability": "9%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Ravens",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "5-9-1"
-          },
           {
             "opponent": "Colts",
             "location": "vs",
@@ -36,10 +28,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Ravens",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Colts",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       }
     ],
@@ -53,14 +45,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Vikings",
-            "location": "@",
-            "week": "REG16",
-            "date": "Saturday, December 26",
-            "time": null,
-            "opponentRecord": "10-5-0"
-          },
           {
             "opponent": "Jaguars",
             "location": "@",
@@ -79,10 +63,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Vikings",
+          "opponent": "Jaguars",
           "location": "@",
-          "date": "Saturday, December 26",
-          "time": null
+          "date": "Saturday, January 2",
+          "time": "4:30 PM"
         }
       },
       {
@@ -94,14 +78,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Seahawks",
-            "location": "@",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "10-5-0"
-          },
           {
             "opponent": "Buccaneers",
             "location": "@",
@@ -120,10 +96,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Seahawks",
+          "opponent": "Buccaneers",
           "location": "@",
-          "date": "Friday, December 25",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -135,14 +111,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Bears",
-            "location": "@",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "12-3-0"
-          },
           {
             "opponent": "Texans",
             "location": "vs",
@@ -161,10 +129,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Bears",
-          "location": "@",
-          "date": "Friday, December 25",
-          "time": null
+          "opponent": "Texans",
+          "location": "vs",
+          "date": "Monday, January 4",
+          "time": "8:15 PM"
         }
       }
     ]
@@ -181,14 +149,6 @@
         "trendDirection": "same",
         "remainingSchedule": [
           {
-            "opponent": "Eagles",
-            "location": "@",
-            "week": "REG16",
-            "date": "Thursday, December 24",
-            "time": null,
-            "opponentRecord": "4-11-0"
-          },
-          {
             "opponent": "Packers",
             "location": "@",
             "week": "REG17",
@@ -206,10 +166,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Eagles",
+          "opponent": "Packers",
           "location": "@",
-          "date": "Thursday, December 24",
-          "time": null
+          "date": "Monday, January 4",
+          "time": "8:15 PM"
         }
       },
       {
@@ -221,14 +181,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Titans",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "3-12-0"
-          },
           {
             "opponent": "Cardinals",
             "location": "@",
@@ -247,10 +199,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Titans",
-          "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Cardinals",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "4:05 PM"
         }
       },
       {
@@ -262,14 +214,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Patriots",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "8-7-0"
-          },
           {
             "opponent": "Vikings",
             "location": "vs",
@@ -288,10 +232,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Patriots",
+          "opponent": "Vikings",
           "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -303,14 +247,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Browns",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "8-7-0"
-          },
           {
             "opponent": "Bengals",
             "location": "@",
@@ -329,10 +265,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Browns",
-          "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Bengals",
+          "location": "@",
+          "date": "Thursday, December 31",
+          "time": "8:15 PM"
         }
       },
       {
@@ -344,14 +280,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Bengals",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Saturday, December 26",
-            "time": null,
-            "opponentRecord": "10-5-0"
-          },
           {
             "opponent": "Browns",
             "location": "@",
@@ -370,10 +298,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Bengals",
-          "location": "vs",
-          "date": "Saturday, December 26",
-          "time": null
+          "opponent": "Browns",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -385,14 +313,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Dolphins",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "1-14-0"
-          },
           {
             "opponent": "Chiefs",
             "location": "vs",
@@ -411,10 +331,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Dolphins",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Chiefs",
+          "location": "vs",
+          "date": "Saturday, January 2",
+          "time": "8:00 PM"
         }
       },
       {
@@ -426,14 +346,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Raiders",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "6-9-0"
-          },
           {
             "opponent": "Steelers",
             "location": "vs",
@@ -452,10 +364,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Raiders",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Steelers",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -467,14 +379,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Chargers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "3-12-0"
-          },
           {
             "opponent": "Bills",
             "location": "vs",
@@ -493,10 +397,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Chargers",
+          "opponent": "Bills",
           "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       }
     ],
@@ -510,14 +414,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Falcons",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "4-11-0"
-          },
           {
             "opponent": "Rams",
             "location": "vs",
@@ -536,10 +432,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Falcons",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Rams",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -551,14 +447,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Jaguars",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "11-4-0"
-          },
           {
             "opponent": "Giants",
             "location": "vs",
@@ -577,10 +465,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Jaguars",
+          "opponent": "Giants",
           "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -592,14 +480,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Cardinals",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "4-11-0"
-          },
           {
             "opponent": "Falcons",
             "location": "@",
@@ -618,10 +498,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Cardinals",
-          "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Falcons",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -633,14 +513,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Saints",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "5-10-0"
-          },
           {
             "opponent": "Raiders",
             "location": "vs",
@@ -659,10 +531,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Saints",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Raiders",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "4:05 PM"
         }
       },
       {
@@ -674,14 +546,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Buccaneers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "6-9-0"
-          },
           {
             "opponent": "Saints",
             "location": "vs",
@@ -700,10 +564,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Buccaneers",
+          "opponent": "Saints",
           "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -715,14 +579,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Texans",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Thursday, December 24",
-            "time": null,
-            "opponentRecord": "6-9-0"
-          },
           {
             "opponent": "49ers",
             "location": "@",
@@ -741,10 +597,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Texans",
-          "location": "vs",
-          "date": "Thursday, December 24",
-          "time": null
+          "opponent": "49ers",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "4:25 PM"
         }
       }
     ]
@@ -758,14 +614,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Broncos",
-            "location": "@",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "11-4-0"
-          },
           {
             "opponent": "Dolphins",
             "location": "@",
@@ -784,10 +632,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Broncos",
+          "opponent": "Dolphins",
           "location": "@",
-          "date": "Friday, December 25",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -797,14 +645,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Bills",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "13-2-0"
-          },
           {
             "opponent": "Patriots",
             "location": "@",
@@ -823,10 +663,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Bills",
-          "location": "vs",
-          "date": "Friday, December 25",
-          "time": null
+          "opponent": "Patriots",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "8:20 PM"
         }
       },
       {
@@ -836,14 +676,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Cowboys",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "5-10-0"
-          },
           {
             "opponent": "Commanders",
             "location": "vs",
@@ -862,10 +694,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Cowboys",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Commanders",
+          "location": "vs",
+          "date": "Saturday, January 2",
+          "time": "4:30 PM"
         }
       },
       {
@@ -875,14 +707,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Colts",
-            "location": "@",
-            "week": "REG16",
-            "date": "Saturday, December 26",
-            "time": null,
-            "opponentRecord": "4-11-0"
-          },
           {
             "opponent": "Ravens",
             "location": "vs",
@@ -901,10 +725,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Colts",
-          "location": "@",
-          "date": "Saturday, December 26",
-          "time": null
+          "opponent": "Ravens",
+          "location": "vs",
+          "date": "Thursday, December 31",
+          "time": "8:15 PM"
         }
       },
       {
@@ -914,14 +738,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "49ers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "13-2-0"
-          },
           {
             "opponent": "Chargers",
             "location": "@",
@@ -940,27 +756,19 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "49ers",
-          "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Chargers",
+          "location": "@",
+          "date": "Saturday, January 2",
+          "time": "8:00 PM"
         }
       },
       {
         "name": "Steelers",
         "record": "8-6-1",
-        "probability": "66%",
+        "probability": "65%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Panthers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "9-6-0"
-          },
           {
             "opponent": "Titans",
             "location": "@",
@@ -979,27 +787,19 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Panthers",
-          "location": "vs",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Titans",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
         "name": "Patriots",
         "record": "8-7",
-        "probability": "74%",
+        "probability": "71%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Jets",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "6-9-0"
-          },
           {
             "opponent": "Broncos",
             "location": "vs",
@@ -1018,10 +818,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Jets",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Broncos",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "8:20 PM"
         }
       }
     ],
@@ -1033,14 +833,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Chiefs",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "10-5-0"
-          },
           {
             "opponent": "Eagles",
             "location": "vs",
@@ -1059,10 +851,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Chiefs",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Eagles",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "4:25 PM"
         }
       },
       {
@@ -1072,14 +864,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Packers",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "8-7-0"
-          },
           {
             "opponent": "Lions",
             "location": "vs",
@@ -1098,10 +882,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Packers",
+          "opponent": "Lions",
           "location": "vs",
-          "date": "Friday, December 25",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "4:25 PM"
         }
       },
       {
@@ -1111,14 +895,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Steelers",
-            "location": "@",
-            "week": "REG16",
-            "date": "Sunday, December 27",
-            "time": null,
-            "opponentRecord": "8-6-1"
-          },
           {
             "opponent": "Seahawks",
             "location": "vs",
@@ -1137,27 +913,19 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Steelers",
-          "location": "@",
-          "date": "Sunday, December 27",
-          "time": null
+          "opponent": "Seahawks",
+          "location": "vs",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
         "name": "Giants",
         "record": "8-6-1",
-        "probability": "66%",
+        "probability": "65%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Lions",
-            "location": "@",
-            "week": "REG16",
-            "date": "Monday, December 28",
-            "time": null,
-            "opponentRecord": "12-3-0"
-          },
           {
             "opponent": "Cowboys",
             "location": "@",
@@ -1176,10 +944,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Lions",
+          "opponent": "Cowboys",
           "location": "@",
-          "date": "Monday, December 28",
-          "time": null
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -1189,14 +957,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Giants",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Monday, December 28",
-            "time": null,
-            "opponentRecord": "8-6-1"
-          },
           {
             "opponent": "Bears",
             "location": "@",
@@ -1215,27 +975,19 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Giants",
-          "location": "vs",
-          "date": "Monday, December 28",
-          "time": null
+          "opponent": "Bears",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "4:25 PM"
         }
       },
       {
         "name": "Vikings",
         "record": "10-5",
-        "probability": "90%",
+        "probability": "91%",
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Commanders",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Saturday, December 26",
-            "time": null,
-            "opponentRecord": "7-7-1"
-          },
           {
             "opponent": "Jets",
             "location": "@",
@@ -1254,10 +1006,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Commanders",
-          "location": "vs",
-          "date": "Saturday, December 26",
-          "time": null
+          "opponent": "Jets",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       },
       {
@@ -1267,14 +1019,6 @@
         "trend": "0",
         "trendDirection": "same",
         "remainingSchedule": [
-          {
-            "opponent": "Rams",
-            "location": "vs",
-            "week": "REG16",
-            "date": "Friday, December 25",
-            "time": null,
-            "opponentRecord": "8-7-0"
-          },
           {
             "opponent": "Panthers",
             "location": "@",
@@ -1293,10 +1037,10 @@
           }
         ],
         "nextOpponent": {
-          "opponent": "Rams",
-          "location": "vs",
-          "date": "Friday, December 25",
-          "time": null
+          "opponent": "Panthers",
+          "location": "@",
+          "date": "Sunday, January 3",
+          "time": "1:00 PM"
         }
       }
     ]
