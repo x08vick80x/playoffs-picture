@@ -2246,15 +2246,6 @@
       "week": "REG17",
       "matches": [
         {
-          "home": "Bengals",
-          "away": "Ravens",
-          "date": "Thursday, December 31",
-          "time": "8:15 PM",
-          "final": false,
-          "awayScore": null,
-          "homeScore": null
-        },
-        {
           "home": "Jaguars",
           "away": "Commanders",
           "date": "Saturday, January 2",
@@ -2388,6 +2379,15 @@
           "final": false,
           "awayScore": null,
           "homeScore": null
+        },
+        {
+          "home": "Bengals",
+          "away": "Ravens",
+          "date": "Thursday, December 31",
+          "time": null,
+          "final": true,
+          "awayScore": 30,
+          "homeScore": 37
         }
       ]
     },
@@ -2542,42 +2542,6 @@
     }
   ],
   "teamSchedules": {
-    "Ravens": [
-      {
-        "opponent": "Bengals",
-        "location": "@",
-        "week": "REG17",
-        "date": "Thursday, December 31",
-        "time": "8:15 PM",
-        "opponentRecord": "10-5-0"
-      },
-      {
-        "opponent": "Steelers",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-6-1"
-      }
-    ],
-    "Bengals": [
-      {
-        "opponent": "Ravens",
-        "location": "vs",
-        "week": "REG17",
-        "date": "Thursday, December 31",
-        "time": "8:15 PM",
-        "opponentRecord": "5-9-1"
-      },
-      {
-        "opponent": "Browns",
-        "location": "vs",
-        "week": "REG18",
-        "date": null,
-        "time": null,
-        "opponentRecord": "8-7-0"
-      }
-    ],
     "Commanders": [
       {
         "opponent": "Jaguars",
@@ -2791,7 +2755,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "10-5-0"
+        "opponentRecord": "11-5-0"
       }
     ],
     "Giants": [
@@ -2917,7 +2881,7 @@
         "week": "REG18",
         "date": null,
         "time": null,
-        "opponentRecord": "5-9-1"
+        "opponentRecord": "5-10-1"
       }
     ],
     "Titans": [
@@ -3116,6 +3080,42 @@
         "date": null,
         "time": null,
         "opponentRecord": "12-3-0"
+      }
+    ],
+    "Ravens": [
+      {
+        "opponent": "Bengals",
+        "location": "@",
+        "week": "REG17",
+        "date": "Thursday, December 31",
+        "time": null,
+        "opponentRecord": "11-5-0"
+      },
+      {
+        "opponent": "Steelers",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-6-1"
+      }
+    ],
+    "Bengals": [
+      {
+        "opponent": "Ravens",
+        "location": "vs",
+        "week": "REG17",
+        "date": "Thursday, December 31",
+        "time": null,
+        "opponentRecord": "5-10-1"
+      },
+      {
+        "opponent": "Browns",
+        "location": "vs",
+        "week": "REG18",
+        "date": null,
+        "time": null,
+        "opponentRecord": "8-7-0"
       }
     ]
   }
